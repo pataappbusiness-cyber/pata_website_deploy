@@ -101,15 +101,15 @@
 </head>
 <body>
     <div class="container">
-        <h1>🤔 Tem a certeza?</h1>
+        <h1>🤔 Tens a certeza?</h1>
 
         <p>
-            <span class="nome" id="userName">Utilizador</span>, está prestes a cancelar
-            a sua subscrição da lista de espera da PATA.
+            <span class="nome" id="userName">Utilizador</span>, estás prestes a cancelar
+            a tua subscrição da lista de espera da PATA.
         </p>
 
         <div class="warning">
-            ⚠️ <strong>Atenção:</strong> Ao cancelar, irá perder a sua posição
+            ⚠️ <strong>Atenção:</strong> Ao cancelar, irás perder a tua posição
             <strong>#<span id="userPosition">?</span></strong> e os benefícios exclusivos de
             membro fundador.
         </div>
@@ -125,7 +125,7 @@
 
         <div class="footer">
             <p>
-                © 2025 PATA Telemedicina Veterinária Lda.<br>
+                © 2026 PATA.<br>
                 Feito em Portugal 🇵🇹 para patudos de todo o mundo 🐾
             </p>
         </div>
@@ -156,7 +156,7 @@
 
         function confirmUnsubscribe() {
             if (!email) {
-                alert('Erro: Dados de cancelamento inválidos. Por favor, use o link do email.');
+                alert('Erro: Dados de cancelamento inválidos. Por favor, usa o link do email.');
                 return;
             }
 
@@ -171,7 +171,7 @@
                 + '&email=' + encodeURIComponent(email)
                 + '&callback=handleUnsubscribeResponse';
             script.onerror = function() {
-                window.location.href = '/unsubscribe/error?message=' + encodeURIComponent('Erro de rede. Tente novamente.');
+                window.location.href = '/unsubscribe/error?message=' + encodeURIComponent('Erro de rede. Tenta novamente.');
             };
             document.body.appendChild(script);
         }

@@ -9,11 +9,7 @@
 
     <link rel="dns-prefetch" href="https://media.pata.care">
     <link rel="dns-prefetch" href="https://fonts.bunny.net">
-    <link rel="dns-prefetch" href="https://cdn.consentmanager.net">
-    <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
-    <link rel="dns-prefetch" href="https://www.googletagmanager.com">
-    <link rel="dns-prefetch" href="https://www.google.com">
-    <link rel="dns-prefetch" href="https://script.google.com">
+    <link rel="stylesheet" href="./legal/legal.css">
 
     <!-- Preload ALL critical fonts for hero section -->
     <link rel="preload" href="https://fonts.bunny.net/mona-sans/files/mona-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -25,39 +21,20 @@
 
     <!-- Prefetch deferred scripts while browser is idle -->
     <link rel="prefetch" href="./src/js/dist/scripts-deferred.min.js" as="script">
-    <link rel="prefetch" href="./src/js/dist/scripts-lazy.min.js" as="script">
+    <link rel="prefetch" href="./src/js/dist/scripts-lazy.min.js?v=a1" as="script">
 
-    <!-- Google Analytics - deferred to improve LCP/FCP -->
-    <script>
-      window.addEventListener('load', function() {
-        setTimeout(function() {
-          var script = document.createElement('script');
-          script.src = 'https://www.googletagmanager.com/gtag/js?id=G-JD85N7J78Y';
-          script.async = true;
-          document.head.appendChild(script);
-          script.onload = function() {
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-            gtag('config', 'G-JD85N7J78Y');
-          };
-        }, 2000);
-      });
-    </script>
 
-    <title>PATA - Veterinária Online 24/7 | Telemedicina Veterinária em Portugal</title>
-    <meta name="title" content="PATA - Veterinária Online 24/7 | Telemedicina Veterinária em Portugal">
-    <meta name="description" content="Acesso a veterinários licenciados em menos de 60 segundos. Consultas online, IA inteligente, farmácia veterinária. Cuide do seu cão ou gato 24/7 sem sair de casa.">
-    <meta name="keywords" content="veterinário online, telemedicina veterinária, consulta veterinária, cuidados animais, vet online portugal">
+
+    <title>PATA | Aconselhamento veterinário por vídeo</title>
+    <meta name="title" content="PATA | Aconselhamento veterinário por vídeo">
+    <meta name="description" content="Aconselhamento veterinário por vídeo para o teu cão ou gato, e loja de ração, suplementos e produtos de higiene. Em Portugal.">
+    <meta name="keywords" content="veterinário online, aconselhamento veterinário, cuidados animais, cão, gato, Portugal">
     <link rel="canonical" href="https://pata.care/">
 
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://pata.care/">
-    <meta property="og:title" content="PATA - Veterinária Online 24/7 | Telemedicina Veterinária">
-    <meta property="og:description" content="Acesso a veteriná
-    
-    
-    rios licenciados em menos de 60 segundos. Cuide do seu patudo 24/7.">
+    <meta property="og:title" content="PATA | Aconselhamento veterinário por vídeo">
+    <meta property="og:description" content="Aconselhamento veterinário por vídeo para o teu cão ou gato, sem sair de casa.">
     <meta property="og:image" content="https://pata.care/metadata/facebook/facebook-min.jpg">
     <meta property="og:locale" content="pt_PT">
     <meta property="og:site_name" content="PATA">
@@ -65,15 +42,14 @@
     
     <meta property="twitter:card" content="summary_large_image">
     <meta property="twitter:url" content="https://pata.care/">
-    <meta property="twitter:title" content="PATA - Veterinária Online 24/7">
-    <meta property="twitter:description" content="Acesso a veterinários licenciados em menos de 60 segundos.">
+    <meta property="twitter:title" content="PATA | Aconselhamento veterinário por vídeo">
+    <meta property="twitter:description" content="Aconselhamento veterinário por vídeo.">
     <meta property="twitter:image" content="https://pata.care/metadata/twitter/twitter-min.jpg">
 
     <link rel="icon" type="image/svg+xml" href="./src/img/icons/logo.svg">
     <link rel="icon" type="image/png" sizes="32x32" href="./src/img/icons/32_logo.svg">
     <link rel="icon" type="image/png" sizes="16x16" href="/src/img/icons/16_logo.svg">
     <link rel="apple-touch-icon" sizes="180x180" href="/src/img/icons/apple-touch-pata.png">
-    <link rel="manifest" href="/site.webmanifest">
 
     <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
     <meta name="theme-color" content="#FFF8F2" media="(prefers-color-scheme: light)">
@@ -83,10 +59,10 @@
         "@context": "https://schema.org",
         "@type": "VeterinaryCare",
         "name": "PATA",
-        "description": "Telemedicina veterinária 24/7 em Portugal",
+        "description": "Aconselhamento veterinário por vídeo em Portugal",
         "url": "https://pata.care",
         "logo": "https://pata.care/src/img/icons/logo_signature.svg",
-        "telephone": "+351-XXX-XXX-XXX",
+        
         "email": "ola@pata.care",
         "address": {
             "@type": "PostalAddress",
@@ -102,13 +78,13 @@
             {
                 "@type": "Offer",
                 "name": "Slot de aconselhamento veterinário agendado",
-                "price": "14.99",
+                "price": "10.99",
                 "priceCurrency": "EUR"
             },
             {
                 "@type": "Offer",
                 "name": "Slot de aconselhamento veterinário urgente",
-                "price": "19.99",
+                "price": "12.99",
                 "priceCurrency": "EUR"
             }
         ]
@@ -722,21 +698,14 @@
             <nav class="navbar-links" id="navbar-links">
                 <a href="#problem1" class="navbar-link">Problema</a>
                 <a href="#solution1" class="navbar-link">Solução</a>
-                <a href="#joinus1" class="navbar-link">Junte-se a nós</a>
+                <a href="#joinus1" class="navbar-link">Junta-te a nós</a>
                 
-                <button class="navbar-cta-button navbar-cta-mobile">
-                    <span>Reservar</span>
-                </button>
             </nav>
 
-            <div class="navbar-buttons">
-                <button class="navbar-cta-button">
-                    <span>Reservar</span>
-                </button>
-            </div>
+            <div class="navbar-buttons"></div>
 
             <button class="navbar-toggle" id="navbarToggle"
-                    aria-label="Abrir menu de navegacao"
+                    aria-label="Abrir menu de navegação"
                     aria-expanded="false"
                     aria-controls="navbar-links">
                 <span></span>
@@ -768,8 +737,7 @@
                     <div class="header-launch">Lançamento: 2026</div>
                     <h1 class="header-title">
                         <span class="header-title-white">
-                            São três da manhã.<br>
-                            O seu patudo não está bem.<br>
+                            O teu patudo não está bem.<br>
                         </span>
                         <span class="header-title-orange">E agora?</span>
                     </h1>
@@ -812,11 +780,11 @@
 
                     <div class="mockup-center" data-parallax="0.15">
                         <picture>
-                            <source srcset="./src/img/new_images/mockup_no_bg_mobile.webp" type="image/webp" media="(max-width: 768px)">
-                            <source srcset="./src/img/new_images/mockup_no_bg.webp" type="image/webp">
+                            <source srcset="./src/img/new_images/mockup_loja_mobile.webp" type="image/webp" media="(max-width: 768px)">
+                            <source srcset="./src/img/new_images/mockup_loja.webp" type="image/webp">
                             <img
-                                src="./src/img/new_images/mockup.png"
-                                alt="PATA App - Interface da aplicação de telemedicina veterinária"
+                                src="./src/img/new_images/mockup_loja.png"
+                                alt="Ecrã da app PATA"
                                 class="mockup-image"
                                 loading="eager"
                                 width="476"
@@ -930,15 +898,15 @@
                 <div class="price-card-orange">
                     <div class="card-content">
                         <h2>Com PATA</h2>
-                        <div class="price">€19,99</div>
-                        <p class="price-note">ou incluído na subscrição de fundador, €12,99 por mês</p>
+                        <div class="price">€12,99</div>
+                        <p class="price-note">por um slot urgente, ou usa o slot incluído numa subscrição de fundador</p>
                     </div>
 
-                    <p class="benefits">Sem sair do sofá.<br>Sem acordar a família.<br>Sem filas de espera.<br>Veterinário licenciado em videochamada.<br>Em 60 segundos.</p>
+                    <p class="benefits">Sem sair do sofá.<br>Sem acordar a família.<br>Veterinário licenciado em videochamada.<br>No teu telemóvel.</p>
 
                     <div class="info-box">
                         <h3>Porquê tão mais barato?</h3>
-                        <p>Sem instalações físicas. Sem rececionistas. Sem salas de espera. Só pagamos veterinários — e eles recebem mais do que em clínica.</p>
+                        <p>Sem instalações físicas. Sem rececionistas. Sem salas de espera.</p>
                     </div>
 
                     <div class="inner-shadows"></div>
@@ -953,22 +921,22 @@
 
                 <div class="problem2-content">
 
-                    <h2 class="problem2-title">Imagine isto:</h2>
+                    <h2 class="problem2-title">Imagina isto:</h2>
 
                     <div class="problem2-text-group">
                         
-                        <p class="problem2-story">São 3h da manhã. O Max vomitou duas vezes. Abre a app PATA.
+                        <p class="problem2-story">O Max vomitou duas vezes. Abres a app PATA e pedes um slot urgente.
 
-Em 47 segundos, está em videochamada com a Dra. Ana.  Ela vê o Max, faz perguntas, acalma-o: "É indigestão. Vou receitar um protetor gástrico.  Amanhã estará bem." A receita chega ao email em segundos. A app mostra a farmácia  mais próxima que abre às 9h. De manhã, avias em 2 minutos.</p>
+Falas por vídeo com um veterinário. Vê o Max, faz-te perguntas e diz-te o que fazer em casa, o que vigiar e quando deve ser visto presencialmente. Se for preciso, encaminha-te para uma clínica.</p>
 
-                        <p class="problem2-conclusion">Volta a dormir. O Max também.</p>
+                        <p class="problem2-conclusion">E sabes o que fazer a seguir.</p>
 
                         <div class="problem2-cost">
-                            <p class="problem2-cost-label">Custo total:</p>
+                            <p class="problem2-cost-label">Custo:</p>
                             <div class="problem2-cost-box">
-                                <p class="problem2-cost-value">€187</p>
+                                <p class="problem2-cost-value">€12,99</p>
                             </div>
-                            <p class="problem2-cost-label">da consulta.</p>
+                            <p class="problem2-cost-label">pelo slot urgente.</p>
                         </div>
                     </div>
 
@@ -977,17 +945,17 @@ Em 47 segundos, está em videochamada com a Dra. Ana.  Ela vê o Max, faz pergun
                 <div class="problem2-animation">
 
                     <picture>
-                        <source srcset="./src/img/images/PATA_APP_350w.webp 350w,
-                                        ./src/img/images/PATA_APP_613w.webp 613w,
-                                        ./src/img/images/PATA_APP.webp 1031w"
+                        <source srcset="./src/img/images/app_ecra_350w.webp 350w,
+                                        ./src/img/images/app_ecra_613w.webp 613w,
+                                        ./src/img/images/app_ecra.webp 1031w"
                                 sizes="(max-width: 480px) 350px, (max-width: 768px) 474px, 570px"
                                 type="image/webp">
-                        <img src="./src/img/images/PATA_APP.webp"
-                             srcset="./src/img/images/PATA_APP_350w.webp 350w,
-                                     ./src/img/images/PATA_APP_613w.webp 613w,
-                                     ./src/img/images/PATA_APP.webp 1031w"
+                        <img src="./src/img/images/app_ecra.webp"
+                             srcset="./src/img/images/app_ecra_350w.webp 350w,
+                                     ./src/img/images/app_ecra_613w.webp 613w,
+                                     ./src/img/images/app_ecra.webp 1031w"
                              sizes="(max-width: 480px) 350px, (max-width: 768px) 474px, 570px"
-                             alt="PATA App - Interface da aplicação de telemedicina veterinária"
+                             alt="Ecrã da app PATA"
                              width="613"
                              height="511"
                              loading="lazy"
@@ -1020,7 +988,7 @@ Em 47 segundos, está em videochamada com a Dra. Ana.  Ela vê o Max, faz pergun
                     </div>
 
                     <div class="problem3-text-group">
-                        <p class="problem3-subtitle">Mas amar não paga consultas. E quando a emergência acontece  às 3h da manhã, o amor não responde ao telefone.</p>
+                        <p class="problem3-subtitle">Mas o amor não paga a conta do veterinário. E quando algo corre mal, o amor não responde ao telefone.</p>
 
                         <p class="problem3-description">
                             Estes números não são estatísticas.<br>
@@ -1036,7 +1004,7 @@ Em 47 segundos, está em videochamada com a Dra. Ana.  Ela vê o Max, faz pergun
                         
                         <div class="problem3-stat-icon">
                             <img src="src/img/icons/tutores_adiam_consultas_animado.svg"
-                                 alt="Clock Icon" width="54" height="54">
+                                 alt="" width="54" height="54">
                         </div>
 
                         <div class="problem3-stat-value-box">
@@ -1056,7 +1024,7 @@ Em 47 segundos, está em videochamada com a Dra. Ana.  Ela vê o Max, faz pergun
                     <div class="problem3-stat-card">
                         
                         <div class="problem3-stat-icon">
-                            <img src="src/img/icons/custo medio de uma consulta veterinaria 1.svg" alt="Medical notes icon" width="54" height="54">
+                            <img src="src/img/icons/custo medio de uma consulta veterinaria 1.svg" alt="" width="54" height="54">
                         </div>
 
                         <div class="problem3-stat-value-box">
@@ -1077,7 +1045,7 @@ Em 47 segundos, está em videochamada com a Dra. Ana.  Ela vê o Max, faz pergun
                         
                         <div class="problem3-stat-icon">
                             <img src="src/img/icons/100 beneficios depois 1.svg"
-                                 alt="Portuguese Homes Icon" width="54" height="54">
+                                 alt="" width="54" height="54">
                         </div>
 
                         <div class="problem3-stat-value-box">
@@ -1085,7 +1053,7 @@ Em 47 segundos, está em videochamada com a Dra. Ana.  Ela vê o Max, faz pergun
                         </div>
 
                         <div class="problem3-stat-info">
-                            <p class="problem3-stat-label">Dos lares portugueses têm animais — 6,7 milhões de patudos</p>
+                            <p class="problem3-stat-label">Dos lares portugueses têm animais, com 6,7 milhões de patudos</p>
                             <a href="https://www.veterinaria-atual.pt/na-clinica/portugal-tem-67-milhoes-de-animais-de-estimacao/"
                                target="_blank"
                                class="problem3-stat-source">
@@ -1104,181 +1072,11 @@ Em 47 segundos, está em videochamada com a Dra. Ana.  Ela vê o Max, faz pergun
             </div>
         </section>
 
-        <section id="problem4" class="problem4-section animated-gradient">
 
-            <div class="problem4-background" aria-hidden="true">
-                <video
-                    class="problem4-background-video"
-                    loop
-                    muted
-                    playsinline
-                    preload="none"
-                    poster="https://media.pata.care/videos/2849936-hd_1280_720_24fps_poster.webp"
-                    data-lazy-video
-                    aria-hidden="true"
-                    role="presentation"
-                    width="1280"
-                    height="720">
-                    <source src="https://media.pata.care/videos/2849936-hd_1280_720_24fps.webm" type="video/webm">
-                    <track kind="captions" src="" label="Sem legendas (video decorativo)" default>
-                </video>
-                <div class="problem4-overlay-dark"></div>
-                <div class="problem4-overlay-saturation"></div>
-            </div>
-
-            <div class="problem4-container">
-
-                <div class="problem4-header">
-                    <h2 class="problem4-title">Não estamos a inventar isto.</h2>
-                    <p class="problem4-subtitle">
-                        Falámos com quem vive este problema todos os dias.
-                    </p>
-                </div>
-
-                <div class="validation-stats">
-
-                    <div class="validation-stat">
-                        <p class="validation-number">500+</p>
-                        <p class="validation-label">Tutores portugueses<br>inquiridos</p>
-                    </div>
-
-                    <div class="validation-stat">
-                        <p class="validation-number">87%</p>
-                        <p class="validation-label">Usariam videoconsulta<br>veterinária</p>
-                    </div>
-
-                    <div class="validation-stat">
-                        <p class="validation-number">92%</p>
-                        <p class="validation-label">Já adiaram consulta<br>por causa do custo</p>
-                    </div>
-
-                </div>
-
-                <div class="problem4-footer">
-                    <p class="survey-info">
-                        Inquéritos de validação PATA · Agosto-Setembro 2025 · Amostra nacional
-                    </p>
-                    <p class="survey-disclaimer">
-                        * Dados preliminares sujeitos a atualização conforme validação em curso.
-                    </p>
-                </div>
-
-            </div>
-
-        </section>
-
-        <section id="problem5" class="problem5-section animated-gradient">
-
-            <div class="problem5-header">
-                <h2 class="problem5-title">Histórias que acontecem todos os dias</h2>
-            </div>
-
-            <div class="problem5-content">
-
-                <ul class="testimonials-grid">
-
-                    <li class="testimonial-item">
-                        <div class="testimonial-card">
-                            
-                            <div class="testimonial-quote-wrapper">
-                                <span class="testimonial-quote-mark" aria-hidden="true">"</span>
-                                <p class="testimonial-quote-text">Eram duas da manhã quando a Luna começou a vomitar. Não parava. Liguei para as urgências — <span class="highlight">€70,90 só para entrar.</span> Mais a gasolina, mais o stress de meter a cadela no carro com as crianças a dormir. Chegámos esgotados, esperámos hora e meia, e o diagnóstico? <span class="normal">"Indigestão. Vai passar."</span> Custou-me <span class="highlight">€150</span> no total. Se pudesse ter feito uma videochamada com um veterinário naquele momento... tudo teria sido diferente.</p>
-                            </div>
-
-                            <div class="testimonial-author">
-                                <p class="testimonial-author-name">Rita, 34 anos, tutora de Border Collie</p>
-                                <p class="testimonial-author-location">Porto · Inquérito de Validação PATA, Setembro 2025</p>
-                            </div>
-                        </div>
-
-                        <div class="pet-icon">
-                            <picture>
-                                <source srcset="src/img/new_images/border_collie.webp" type="image/webp">
-                                <img src="src/img/new_images/border_collie.png"
-                                     alt="Border Collie"
-                                     width="300"
-                                     height="300"
-                                     loading="lazy"
-                                    decoding="async">
-                            </picture>
-                        </div>
-                    </li>
-
-                    <li class="testimonial-item">
-                        <div class="testimonial-card">
-                            
-                            <div class="testimonial-quote-wrapper">
-                                <span class="testimonial-quote-mark" aria-hidden="true">"</span>
-                                <p class="testimonial-quote-text">Vivo no Alentejo. O veterinário mais próximo fica a 35 quilómetros. Para uma consulta de 15 minutos, perco meio dia: viagem, espera, consulta, regresso. O meu rafeiro fica stressado na viagem. Eu perco um turno de trabalho. E muitas vezes é para ouvir <span class="highlight">"está tudo bem, não era nada".</span> Sabe quantas consultas já adiei por isto? Quantas vezes disse "vamos esperar para ver"? Demasiadas. Isso assusta-me.</p>
-                            </div>
-
-                            <div class="testimonial-author">
-                                <p class="testimonial-author-name">Manuel, 52 anos, tutor de Rafeiro Alentejano</p>
-                                <p class="testimonial-author-location">Beja · Inquérito de Validação PATA, Setembro 2025</p>
-                            </div>
-                        </div>
-
-                        <div class="pet-icon">
-                            <picture>
-                                <source srcset="src/img/new_images/rafeiro_alentejano.webp" type="image/webp">
-                                <img src="src/img/new_images/rafeiro_alentejano.png"
-                                     alt="Rafeiro Alentejano"
-                                     width="300"
-                                     height="300"
-                                     loading="lazy"
-                                    decoding="async">
-                            </picture>
-                        </div>
-                    </li>
-
-                    <li class="testimonial-item">
-                        <div class="testimonial-card">
-                            
-                            <div class="testimonial-quote-wrapper">
-                                <span class="testimonial-quote-mark" aria-hidden="true">"</span>
-                                <p class="testimonial-quote-text">O pior não é o dinheiro. O pior é a angústia de procurar no Google às quatro da manhã. <span class="highlight">"Gato a respirar rápido"</span> — um site diz que é normal, outro diz que pode ser fatal. Entro em pânico total. E não tenho ninguém a quem recorrer até ao dia seguinte. Pagaria — e pagaria bem — por ter acesso a um veterinário de verdade, 24/7, que me pudesse dizer: "Calma, isto é normal" ou "Sim, deve ir já às urgências". <span class="highlight">Essa tranquilidade não tem preço.</span></p>
-                            </div>
-
-                            <div class="testimonial-author">
-                                <p class="testimonial-author-name">Mariana, 29 anos, tutora de Persa</p>
-                                <p class="testimonial-author-location">Lisboa · Inquérito de Validação PATA, Agosto 2025</p>
-                            </div>
-                        </div>
-
-                        <div class="pet-icon">
-                            <picture>
-                                <source srcset="src/img/new_images/gato_persa.webp" type="image/webp">
-                                <img src="src/img/new_images/gato_persa.png"
-                                     alt="Gato Persa"
-                                     width="300"
-                                     height="300"
-                                     loading="lazy"
-                                    decoding="async">
-                            </picture>
-                        </div>
-                    </li>
-
-                </ul>
-
-                <div class="problem5-footer">
-                    <p class="problem5-footer-main">
-                        Estas histórias não precisam de continuar.<br>
-                        A PATA existe para isto.
-                    </p>
-
-                    <div class="problem5-footer-cta">
-                        <p class="problem5-footer-subtext">A Rita, o Manuel e a Mariana já se inscreveram.</p>
-                        <p class="problem5-footer-question">E você?</p>
-                    </div>
-                </div>
-
-            </div>
-
-        </section>
 
         <section id="solution1" class="solution1-section">
 
-            <h2 class="solution1-title">Faça as contas</h2>
+            <h2 class="solution1-title">Faz as contas</h2>
 
             <div class="solution1-cards-container">
 
@@ -1314,16 +1112,13 @@ Em 47 segundos, está em videochamada com a Dra. Ana.  Ela vê o Max, faz pergun
                         </div>
 
                         <div class="solution1-card-info">
-                            <p class="solution1-card-label">Sem PATA</p>
-                            <p class="solution1-card-price">€180+</p>
+                            <p class="solution1-card-label">12 slots avulsos</p>
+                            <p class="solution1-card-price">€131,88</p>
                         </div>
 
-                        <p class="solution1-card-source">
-                            Preço urgência noturna:<br>
-                            <a href="https://www.veterinaria-atual.pt/destaques/quais-os-precos-medios-dos-servicos-veterinarios-em-portugal/" target="_blank" rel="noopener noreferrer">
-                                VetBizz Consulting / Veterinária Atual, 2024
-                            </a>
-                        </p>
+                        <p class="solution1-card-source">Slots agendados, a €10,99 cada</p>
+
+
 
                     </div>
 
@@ -1364,22 +1159,22 @@ Em 47 segundos, está em videochamada com a Dra. Ana.  Ela vê o Max, faz pergun
 
                             <div class="solution1-card-column">
                                 <p>Com PATA Fundador Anual</p>
-                                <p>€131,88</p>
+                                <p>€95,88</p>
                                 <p class="solution1-subscription-details">
-                                    €10,99/mês × 12 meses<br>
+                                    €7,99/mês × 12 meses<br>
                                     (1 slot por mês, 12 por ano)
                                 </p>
                             </div>
 
                             <div class="solution1-card-column">
-                                <p>Poupança anual mínima:</p>
-                                <p>€48+</p>
+                                <p>Poupas, se usares os 12:</p>
+                                <p>€36</p>
                             </div>
 
                         </div>
 
                         <p class="solution1-card-disclaimer">
-                            * Plano anual com pagamento único. Também disponível: trimestral <em>(€35,97 por trimestre) ou mensal (€12,99/mês).</em> Poupança face a 12 slots avulsos agendados (€14,99); com slots urgentes (€19,99), chega a €108.
+                            * Plano anual pago de uma vez em cada ano, com renovação automática. Também há trimestral <em>(€23,97 no 1.º trimestre, depois €29,97) e mensal (€7,99 nos 3 primeiros pagamentos, depois €9,99).</em> A comparação é com 12 slots avulsos agendados (€10,99); com slots urgentes (€12,99) a diferença é de €60.
                         </p>
 
                     </div>
@@ -1393,8 +1188,8 @@ Em 47 segundos, está em videochamada com a Dra. Ana.  Ela vê o Max, faz pergun
         <section id="solution2" class="solution2-section animated-gradient">
 
             <div class="solution2-header">
-                <h2 class="solution2-title">Compare as suas opções</h2>
-                <p class="solution2-subtitle">Cada solução tem o seu lugar. Veja qual faz sentido para si.</p>
+                <h2 class="solution2-title">Compara as tuas opções</h2>
+                <p class="solution2-subtitle">Cada solução tem o seu lugar. Vê qual faz sentido para ti.</p>
             </div>
 
             <div class="solution2-table-container">
@@ -1422,13 +1217,13 @@ Em 47 segundos, está em videochamada com a Dra. Ana.  Ela vê o Max, faz pergun
                             <p class="comparison-label">Disponibilidade</p>
                         </div>
                         <div class="table-cell pata-cell">
-                            <p>24/7/365</p>
+                            <p>Horário a anunciar</p>
                         </div>
                         <div class="table-cell regular-cell">
                             <p>Horário comercial</p>
                         </div>
                         <div class="table-cell regular-cell">
-                            <p>24/7</p>
+                            <p>Sem horário</p>
                         </div>
                     </div>
 
@@ -1437,10 +1232,10 @@ Em 47 segundos, está em videochamada com a Dra. Ana.  Ela vê o Max, faz pergun
                             <p class="comparison-label">Tempo de resposta</p>
                         </div>
                         <div class="table-cell pata-cell">
-                            <p>&lt; 60 segundos</p>
+                            <p>Agendamento online</p>
                         </div>
                         <div class="table-cell regular-cell">
-                            <p>Dias (agendamento)</p>
+                            <p>Marcação na clínica</p>
                         </div>
                         <div class="table-cell regular-cell">
                             <p>Imediato</p>
@@ -1452,11 +1247,11 @@ Em 47 segundos, está em videochamada com a Dra. Ana.  Ela vê o Max, faz pergun
                             <p class="comparison-label">Preço por slot</p>
                         </div>
                         <div class="table-cell pata-cell">
-                            <p>€14,99 agendado<br>€19,99 urgente</p>
-                            <p class="small-text">Fundador: €12,99 por mês com 1 slot incluído; slot extra €12,99</p>
+                            <p>€10,99 agendado<br>€12,99 urgente</p>
+                            <p class="small-text">Subscrição com 1 slot por mês incluído; slot extra €9,99</p>
                         </div>
                         <div class="table-cell regular-cell">
-                            <p>€45 - €70</p>
+                            <p>Varia conforme a clínica</p>
                         </div>
                         <div class="table-cell regular-cell">
                             <p>Grátis</p>
@@ -1468,7 +1263,7 @@ Em 47 segundos, está em videochamada com a Dra. Ana.  Ela vê o Max, faz pergun
                             <p class="comparison-label">Orientação profissional</p>
                         </div>
                         <div class="table-cell pata-cell">
-                            <p>✓Veterinário licenciado</p>
+                            <p>✓ Veterinário licenciado</p>
                         </div>
                         <div class="table-cell regular-cell">
                             <p>✓ Veterinário licenciado</p>
@@ -1483,7 +1278,7 @@ Em 47 segundos, está em videochamada com a Dra. Ana.  Ela vê o Max, faz pergun
                             <p class="comparison-label">Exame físico</p>
                         </div>
                         <div class="table-cell pata-cell">
-                            <p>— Encaminha se necessário</p>
+                            <p>✕ Encaminha para uma clínica</p>
                         </div>
                         <div class="table-cell regular-cell">
                             <p>✓ Completo</p>
@@ -1493,20 +1288,7 @@ Em 47 segundos, está em videochamada com a Dra. Ana.  Ela vê o Max, faz pergun
                         </div>
                     </div>
 
-                    <div class="table-row">
-                        <div class="table-cell criteria-cell">
-                            <p class="comparison-label">Receita + Medicação</p>
-                        </div>
-                        <div class="table-cell pata-cell">
-                            <p>✓ Digital + Farmácia próxima</p>
-                        </div>
-                        <div class="table-cell regular-cell">
-                            <p>✓ Presencial</p>
-                        </div>
-                        <div class="table-cell regular-cell">
-                            <p>✕ Não</p>
-                        </div>
-                    </div>
+
 
                     <div class="table-row">
                         <div class="table-cell criteria-cell">
@@ -1528,7 +1310,7 @@ Em 47 segundos, está em videochamada com a Dra. Ana.  Ela vê o Max, faz pergun
                             <p>Ideal para</p>
                         </div>
                         <div class="table-cell pata-cell pata-cell-last">
-                            <p class="small-text">Triagem, dúvidas urgentes, acompanhamento, referenciação personalizada.</p>
+                            <p class="small-text">Dúvidas, sintomas iniciais, acompanhamento e encaminhamento para uma clínica.</p>
                         </div>
                         <div class="table-cell regular-cell">
                             <p class="small-text">Exames, cirurgias, tratamentos presenciais</p>
@@ -1544,7 +1326,7 @@ Em 47 segundos, está em videochamada com a Dra. Ana.  Ela vê o Max, faz pergun
 
             <div class="solution2-footer">
                 <p class="footer-title">A nossa posição:</p>
-                <p class="footer-text">A PATA não substitui a clínica veterinária — complementa-a. Para 70% das situações, uma videoconsulta resolve ou encaminha corretamente. Para os outros 30%, enviamos relatório completo para a clínica da sua área.</p>
+                <p class="footer-text">A PATA não substitui a clínica veterinária, complementa-a. Se o teu animal precisar de ser observado, o veterinário encaminha-te para uma clínica, e o relatório pode seguir para a clínica da tua escolha.</p>
             </div>
 
         </section>
@@ -1556,7 +1338,7 @@ Em 47 segundos, está em videochamada com a Dra. Ana.  Ela vê o Max, faz pergun
                 <div class="solution4-header">
                     <p class="solution4-label">Solução</p>
                     <h2 class="solution4-title">E se existisse uma forma diferente?</h2>
-                    <p class="solution4-subtitle">A PATA não é apenas uma app. É a tranquilidade de saber que, aconteça o que acontecer, tem ajuda imediata. Sempre.</p>
+                    <p class="solution4-subtitle">A PATA não é apenas uma app. É saber que tens um veterinário com quem falar, sem sair de casa.</p>
                 </div>
 
                 <div class="solution4-cards">
@@ -1568,16 +1350,16 @@ Em 47 segundos, está em videochamada com a Dra. Ana.  Ela vê o Max, faz pergun
                                 
                                 <img src="./src/img/icons/hospital 1.svg" alt="Hospital" width="54" height="54">
                             </div>
-                            <h3 class="clinica-title">Clínica PATA</h3>
+                            <h3 class="clinica-title">Veterinários PATA</h3>
                             <div class="clinica-text-group">
-                                <p class="clinica-urgencias">Urgências 24/7</p>
+                                <p class="clinica-urgencias">Urgente</p>
                                 <span class="clinica-plus">+</span>
-                                <p class="clinica-consultas">Consultas</p>
+                                <p class="clinica-consultas">Agendado</p>
                             </div>
                             <picture>
                                 <source srcset="./src/img/new_images/clinica_pata.webp" type="image/webp">
                                 <img src="./src/img/new_images/clinica_pata.png"
-                                     alt="Clínica PATA"
+                                     alt="Veterinária a abraçar um cão"
                                      class="clinica-image"
                                      width="384"
                                      height="800"
@@ -1594,16 +1376,16 @@ Em 47 segundos, está em videochamada com a Dra. Ana.  Ela vê o Max, faz pergun
                                     <img src="./src/img/icons/AI.svg" alt="AI" width="54" height="54">
                                 </div>
                                 <p class="small-card-title">PATA AI</p>
-                                <p class="small-card-text">Assistente que ajuda a descrever sintomas antes da consulta. Mais eficiência. Menos ansiedade.</p>
+                                <p class="small-card-text">Assistente que ajuda a descrever sintomas antes do aconselhamento. Mais eficiência. Menos ansiedade.</p>
                             </div>
 
                             <div class="small-card">
                                 <div class="small-card-icon">
                                     
-                                    <img src="./src/img/icons/24_7.svg" alt="24/7" width="54" height="54">
+                                    <img src="./src/img/icons/24_7.svg" alt="Calendário" width="54" height="54">
                                 </div>
-                                <p class="small-card-title">Videoconsultas 24/7</p>
-                                <p class="small-card-text">Acompanhamento regular, check-ups, segunda opinião. Marque quando quiser, de onde estiver.</p>
+                                <p class="small-card-title">Aconselhamento por vídeo</p>
+                                <p class="small-card-text">Acompanhamento, dúvidas e sintomas iniciais. Marca num dos horários disponíveis, de onde estiveres.</p>
                             </div>
 
                             <div class="small-card">
@@ -1611,8 +1393,8 @@ Em 47 segundos, está em videochamada com a Dra. Ana.  Ela vê o Max, faz pergun
                                     
                                     <img src="./src/img/icons/hospital 1.svg" alt="Hospital" width="54" height="54">
                                 </div>
-                                <p class="small-card-title">Urgências</p>
-                                <p class="small-card-text">O seu patudo não está bem? Videochamada com veterinário licenciado em menos de 60 segundos. Às três da manhã. Ao domingo. No feriado. Sempre.</p>
+                                <p class="small-card-title">Slot urgente</p>
+                                <p class="small-card-text">O teu patudo não está bem? Entra na fila urgente e fala por vídeo com um veterinário, conforme a disponibilidade. Numa emergência, vai logo a uma clínica.</p>
                             </div>
 
                         </div>
@@ -1625,32 +1407,11 @@ Em 47 segundos, está em videochamada com a Dra. Ana.  Ela vê o Max, faz pergun
                             <div class="bottom-card-header">
                                 <div class="bottom-card-icon">
                                     
-                                    <img src="./src/img/icons/farmacia.svg" alt="Farmacia" width="54" height="54">
-                                </div>
-                                <h3 class="bottom-card-title">Receita Digital — Válida em Qualquer Farmácia</h3>
-                            </div>
-                            <p class="bottom-card-text">Após a consulta, o veterinário emite receita eletrónica válida diretamente para o seu email. A app indica a farmácia veterinária mais próxima (aberta ou com horário). Avia em minutos, sem repetir a história.</p>
-                            <picture>
-                                <source srcset="./src/img/new_images/receita_digital.webp" type="image/webp">
-                                <img src="./src/img/new_images/receita_digital.png"
-                                     alt="Receita Digital"
-                                     class="bottom-card-image"
-                                     width="615"
-                                     height="800"
-                                     loading="lazy"
-                                    decoding="async">
-                            </picture>
-                        </div>
-
-                        <div class="bottom-card">
-                            <div class="bottom-card-header">
-                                <div class="bottom-card-icon">
-                                    
                                     <img src="./src/img/icons/marketplace.svg" alt="Marketplace" width="54" height="54">
                                 </div>
-                                <h3 class="bottom-card-title">Loja PATA — Produtos Veterinários em Casa</h3>
+                                <h3 class="bottom-card-title">Loja PATA: produtos para o teu animal</h3>
                             </div>
-                            <p class="bottom-card-text">Ração premium. Suplementação recomendada por veterinários. Desparasitantes. Produtos de higiene e bem-estar. Entrega ao domicílio em 24-48h. Tudo sem receita médica, tudo num só lugar.</p>
+                            <p class="bottom-card-text">Ração, suplementos e produtos de higiene e bem-estar, entregues em tua casa. Vês os portes antes de pagar.</p>
                             <picture>
                                 <source srcset="./src/img/new_images/loja_pata.webp" type="image/webp">
                                 <img src="./src/img/new_images/loja_pata.png"
@@ -1676,8 +1437,8 @@ Em 47 segundos, está em videochamada com a Dra. Ana.  Ela vê o Max, faz pergun
             <div class="joinus1-container">
 
                 <div class="joinus1-header">
-                    <h2 class="joinus1-title">Os primeiros 100</h2>
-                    <p class="joinus1-subtitle">Não são clientes. São co-criadores.</p>
+                    <h2 class="joinus1-title">Os primeiros 500</h2>
+                    <p class="joinus1-subtitle">São co-criadores da PATA.</p>
                 </div>
 
                 <div class="joinus1-top-cards">
@@ -1688,7 +1449,7 @@ Em 47 segundos, está em videochamada com a Dra. Ana.  Ela vê o Max, faz pergun
                             <picture>
                                 <source srcset="./src/img/new_images/primeiros_500_1.webp" type="image/webp">
                                 <img src="./src/img/new_images/primeiros_500_1.png"
-                                     alt="Primeiros 100 fundadores"
+                                     alt="Primeiros 500 fundadores"
                                      class="card-background-image"
                                      width="800"
                                      height="534"
@@ -1736,7 +1497,7 @@ Em 47 segundos, está em videochamada com a Dra. Ana.  Ela vê o Max, faz pergun
                                 <p class="card-label">Com PATA, esse valor paga</p>
 
                                 <div class="price-badge">
-                                    <p class="price-value price-value-orange">5 meses</p>
+                                    <p class="price-value price-value-orange">7 meses</p>
                                     <span class="price-subtitle">de subscrição</span>
                                 </div>
                             </div>
@@ -1751,16 +1512,17 @@ Em 47 segundos, está em videochamada com a Dra. Ana.  Ela vê o Max, faz pergun
 
                                 <div class="price-badge">
                                     <div class="price-inline">
-                                        <p class="price-value">€12,99</p>
+                                        <p class="price-value">€7,99</p>
                                         <span class="price-suffix">/mês</span>
                                     </div>
                                 </div>
+                                <p class="card-description">Nos 3 primeiros pagamentos, depois €9,99 por mês.</p>
                             </div>
 
                             <div class="card-divider"></div>
 
                             <div class="card-section">
-                                <h3 class="card-section-title">Preço normal depois dos 100:</h3>
+                                <h3 class="card-section-title">Preço normal depois dos 500:</h3>
 
                                 <div class="price-badge">
                                     <div class="price-inline">
@@ -1792,7 +1554,7 @@ Em 47 segundos, está em videochamada com a Dra. Ana.  Ela vê o Max, faz pergun
                                 <p class="plan-title">depois 1 por mês</p>
                             </div>
 
-                            <p class="plan-footer-text">€35,97 por trimestre, o equivalente a €11,99 por mês<br>Paga adiantado</p>
+                            <p class="plan-footer-text">€23,97 no 1.º trimestre, depois €29,97 por trimestre<br>Pagas adiantado</p>
                         </div>
                     </div>
 
@@ -1811,14 +1573,14 @@ Em 47 segundos, está em videochamada com a Dra. Ana.  Ela vê o Max, faz pergun
                                 </div>
 
                                 <div class="plan-info">
-                                    <p class="plan-title">Paga adiantado</p>
+                                    <p class="plan-title">Pagas adiantado</p>
                                     <p class="plan-number">12</p>
                                     <p class="plan-title">slots por ano</p>
                                 </div>
 
                                 <div class="plan-divider"></div>
 
-                                <p class="plan-footer-italic">€131,88 por ano, o equivalente a €10,99 por mês. Primeiro slot no dia 1, depois 1 por mês. O preço fica bloqueado enquanto a subscrição durar.</p>
+                                <p class="plan-footer-italic">€95,88 por ano, o equivalente a €7,99 por mês. Primeiro slot no dia 1, depois 1 por mês. O preço fica bloqueado enquanto a subscrição durar.</p>
                             </div>
                         </div>
                     </div>
@@ -1836,7 +1598,7 @@ Em 47 segundos, está em videochamada com a Dra. Ana.  Ela vê o Max, faz pergun
                                 <p class="plan-title">slot</p>
                             </div>
 
-                            <p class="plan-footer-text">€12,99 por mês; primeiro slot ao 3.º pagamento</p>
+                            <p class="plan-footer-text">€7,99 nos 3 primeiros pagamentos, depois €9,99 por mês; primeiro slot ao 3.º pagamento</p>
                         </div>
                     </div>
 
@@ -1865,7 +1627,7 @@ Em 47 segundos, está em videochamada com a Dra. Ana.  Ela vê o Max, faz pergun
 
                         <div class="benefit-card-content">
                             <p class="benefit-card-title">1 slot por mês incluído</p>
-                            <p class="benefit-card-text">Urgência ou agendada, decide quando usar</p>
+                            <p class="benefit-card-text">Urgente ou agendado, decide quando usar</p>
                         </div>
 
                         <div class="benefit-card-shadows"></div>
@@ -1903,7 +1665,7 @@ Em 47 segundos, está em videochamada com a Dra. Ana.  Ela vê o Max, faz pergun
 
                         <div class="benefit-card-content">
                             <p class="benefit-card-title">Acesso prioritário</p>
-                            <p class="benefit-card-text">A sua opinião molda o produto</p>
+                            <p class="benefit-card-text">A tua opinião molda o produto</p>
                         </div>
 
                         <div class="benefit-card-shadows"></div>
@@ -1932,7 +1694,7 @@ Em 47 segundos, está em videochamada com a Dra. Ana.  Ela vê o Max, faz pergun
 
                 <div class="joinus2-bottom-text">
                     <p class="joinus2-bottom-statement">
-                        Não é escassez artificial. Queremos construir a PATA consigo, não apenas para si. O seu feedback será essencial.
+                        Não é escassez artificial. Queremos construir a PATA contigo, não apenas para ti. O teu feedback será essencial.
                     </p>
                 </div>
 
@@ -1941,16 +1703,15 @@ Em 47 segundos, está em videochamada com a Dra. Ana.  Ela vê o Max, faz pergun
                     <div class="warning-card-header">
                         <div class="warning-icon-bubble">
                             
-                            <img src="src/img/icons/adiar.svg" alt="Clock alarm icon" width="24" height="24">
+                            <img src="src/img/icons/adiar.svg" alt="" width="24" height="24">
                         </div>
-                        <p class="warning-card-title">Se esperar:</p>
+                        <p class="warning-card-title">Se esperares:</p>
                     </div>
 
                     <div class="warning-card-content">
                         <p class="warning-card-text">
-                            Perde o preço de fundador (€12,99 → €14,99 por mês, preço normal).<br>
-                            Perde o preço bloqueado.<br>
-                            E na próxima emergência às 3h da manhã? Continua a pagar €70,90.
+                            Perdes o preço de fundador: passas a pagar €14,99 por mês, o preço normal, em vez de €9,99.<br>
+                            Perdes o preço bloqueado.
                         </p>
                     </div>
 
@@ -1963,7 +1724,7 @@ Em 47 segundos, está em videochamada com a Dra. Ana.  Ela vê o Max, faz pergun
 
         <section id="faq" class="faq-section animated-gradient">
 
-            <h2 class="faq-title">Perguntas frequentes sobre consultas veterinárias online</h2>
+            <h2 class="faq-title">Perguntas frequentes sobre aconselhamento veterinário por vídeo</h2>
 
             <svg style="display:none">
                 <symbol id="faq-arrow" viewBox="0 0 16 16" fill="none">
@@ -1982,7 +1743,7 @@ Em 47 segundos, está em videochamada com a Dra. Ana.  Ela vê o Max, faz pergun
                     </button>
                     <div class="faq-answer">
                         <p class="faq-answer-text">
-                            Não. A PATA complementa os cuidados veterinários tradicionais. É ideal para situações não urgentes, dúvidas sobre comportamento, alimentação, ou sintomas iniciais. Em casos graves ou emergências reais, recomendamos sempre uma consulta presencial.
+                            Não. A PATA complementa a clínica veterinária. Serve para dúvidas sobre comportamento, alimentação ou sintomas iniciais. Em casos graves, vai logo a uma clínica.
                         </p>
                     </div>
                 </div>
@@ -1998,7 +1759,7 @@ Em 47 segundos, está em videochamada com a Dra. Ana.  Ela vê o Max, faz pergun
                     </button>
                     <div class="faq-answer">
                         <p class="faq-answer-text">
-                            Sim. Todos os veterinários da PATA são licenciados pela Ordem dos Médicos Veterinários de Portugal e têm experiência comprovada em medicina veterinária. Trabalhamos apenas com profissionais qualificados e certificados.
+                            Sim. Todos os veterinários da PATA estão inscritos na Ordem dos Médicos Veterinários.
                         </p>
                     </div>
                 </div>
@@ -2014,7 +1775,7 @@ Em 47 segundos, está em videochamada com a Dra. Ana.  Ela vê o Max, faz pergun
                     </button>
                     <div class="faq-answer">
                         <p class="faq-answer-text">
-                            Atualmente atendemos cães e gatos. Estamos a planear expandir para outros animais domésticos no futuro. A nossa plataforma foi desenvolvida especificamente para as necessidades mais comuns destes animais de companhia.
+                            Por agora, cães e gatos.
                         </p>
                     </div>
                 </div>
@@ -2023,14 +1784,14 @@ Em 47 segundos, está em videochamada com a Dra. Ana.  Ela vê o Max, faz pergun
 
                 <div class="faq-item">
                     <button class="faq-question-button" type="button">
-                        <span class="faq-question-text">Como funciona a receita digital?</span>
+                        <span class="faq-question-text">Posso usar a PATA numa emergência?</span>
                         <div class="faq-toggle-button">
                             <svg class="faq-arrow-icon"><use href="#faq-arrow"/></svg>
                         </div>
                     </button>
                     <div class="faq-answer">
                         <p class="faq-answer-text">
-                            Se necessário, o veterinário pode emitir uma receita digital válida, que será enviada diretamente para o seu email. Esta receita pode ser usada em qualquer farmácia veterinária ou pet shop para adquirir medicamentos prescritos.
+                            Não. A PATA não é um serviço de emergência. Perante um trauma grave, uma hemorragia ou dificuldade em respirar, vai de imediato a uma clínica veterinária com urgência.
                         </p>
                     </div>
                 </div>
@@ -2039,30 +1800,14 @@ Em 47 segundos, está em videochamada com a Dra. Ana.  Ela vê o Max, faz pergun
 
                 <div class="faq-item">
                     <button class="faq-question-button" type="button">
-                        <span class="faq-question-text">Posso usar a PATA para emergências reais?</span>
+                        <span class="faq-question-text">E se o veterinário precisar de ver o meu animal?</span>
                         <div class="faq-toggle-button">
                             <svg class="faq-arrow-icon"><use href="#faq-arrow"/></svg>
                         </div>
                     </button>
                     <div class="faq-answer">
                         <p class="faq-answer-text">
-                            A PATA ajuda a avaliar a urgência da situação. Em caso de emergência real (trauma grave, sangramento intenso, dificuldade respiratória severa), o veterinário irá recomendar que leve o seu animal imediatamente a uma clínica de urgência.
-                        </p>
-                    </div>
-                </div>
-
-                <hr class="faq-separator" aria-hidden="true">
-
-                <div class="faq-item">
-                    <button class="faq-question-button" type="button">
-                        <span class="faq-question-text">O que acontece se o veterinário não conseguir diagnosticar por vídeo?</span>
-                        <div class="faq-toggle-button">
-                            <svg class="faq-arrow-icon"><use href="#faq-arrow"/></svg>
-                        </div>
-                    </button>
-                    <div class="faq-answer">
-                        <p class="faq-answer-text">
-                            Se o veterinário determinar que é necessário um exame físico ou exames complementares (análises, raio-X), irá recomendar uma consulta presencial e fornecer orientações sobre os próximos passos. A sua consulta PATA não é desperdiçada.
+                            Se for preciso um exame físico ou exames como análises ou raio-X, o veterinário diz-te para ires a uma clínica e explica-te os próximos passos.
                         </p>
                     </div>
                 </div>
@@ -2078,7 +1823,7 @@ Em 47 segundos, está em videochamada com a Dra. Ana.  Ela vê o Max, faz pergun
                     </button>
                     <div class="faq-answer">
                         <p class="faq-answer-text">
-                            Sim, pode cancelar a qualquer momento sem penalizações. O cancelamento tem efeito no final do período de faturação atual, e continuará com acesso até essa data. Não fazemos cobranças surpresa.
+                            Sim, podes cancelar a qualquer momento. O cancelamento tem efeito no fim do período já pago e manténs o acesso até lá.
                         </p>
                     </div>
                 </div>
@@ -2099,22 +1844,6 @@ Em 47 segundos, está em videochamada com a Dra. Ana.  Ela vê o Max, faz pergun
                     </div>
                 </div>
 
-                <hr class="faq-separator" aria-hidden="true">
-
-                <div class="faq-item">
-                    <button class="faq-question-button" type="button">
-                        <span class="faq-question-text">Os meus dados estão seguros?</span>
-                        <div class="faq-toggle-button">
-                            <svg class="faq-arrow-icon"><use href="#faq-arrow"/></svg>
-                        </div>
-                    </button>
-                    <div class="faq-answer">
-                        <p class="faq-answer-text">
-                            Sim. A PATA está em conformidade com o RGPD. Todos os dados são encriptados, armazenados de forma segura, e nunca partilhados com terceiros sem o seu consentimento. As consultas são confidenciais e protegidas.
-                        </p>
-                    </div>
-                </div>
-
             </div>
 
         </section>
@@ -2123,134 +1852,20 @@ Em 47 segundos, está em videochamada com a Dra. Ana.  Ela vê o Max, faz pergun
             <div class="reservar-container">
                 
                 <div class="reservar-form-column">
-                    <form id="reservarForm" class="reservar-form-card" onsubmit="return false">
-                        
+                    <div class="reservar-form-card">
                         <div class="reservar-form-header">
-                            <h2 class="reservar-form-title">Reserve o seu lugar</h2>
-                            <p class="reservar-form-subtitle">Sem pagamento. Sem compromisso. Apenas acesso prioritário.</p>
-                            <p class="reservar-counter" style="opacity: 0; transition: opacity 0.4s ease;" aria-hidden="true">Restam <span id="remainingSpots"></span> de <span id="totalSpots"></span> lugares de fundador</p>
+                            <h2 class="reservar-form-title">Lista de espera</h2>
                         </div>
-
                         <div class="reservar-form-fields">
-                            
-                            <div class="reservar-form-group">
-                                <label for="reservarNome" class="reservar-form-label">Nome</label>
-                                <input
-                                    type="text"
-                                    id="reservarNome"
-                                    name="nome"
-                                    class="reservar-form-input"
-                                    placeholder="Como se chama?"
-                                    required
-                                    aria-required="true"
-                                >
-                                <span class="reservar-error-message" id="reservarNomeError" role="alert"></span>
-                            </div>
-
-                            <div class="reservar-form-group">
-                                <label for="reservarEmail" class="reservar-form-label">Email</label>
-                                <input
-                                    type="email"
-                                    id="reservarEmail"
-                                    name="email"
-                                    class="reservar-form-input"
-                                    placeholder="seuemail@exemplo.pt"
-                                    required
-                                    aria-required="true"
-                                >
-                                <span class="reservar-error-message" id="reservarEmailError" role="alert"></span>
-                            </div>
-
-                            <div class="reservar-form-group">
-                                <label for="reservarDistrito" class="reservar-form-label">Distrito</label>
-                                <select
-                                    id="reservarDistrito"
-                                    name="distrito"
-                                    class="reservar-form-select"
-                                    required
-                                    aria-required="true"
-                                >
-                                    <option value="">Selecione um distrito</option>
-                                    <option value="Aveiro">Aveiro</option>
-                                    <option value="Beja">Beja</option>
-                                    <option value="Braga">Braga</option>
-                                    <option value="Bragança">Bragança</option>
-                                    <option value="Castelo Branco">Castelo Branco</option>
-                                    <option value="Coimbra">Coimbra</option>
-                                    <option value="Évora">Évora</option>
-                                    <option value="Faro">Faro</option>
-                                    <option value="Guarda">Guarda</option>
-                                    <option value="Leiria">Leiria</option>
-                                    <option value="Lisboa">Lisboa</option>
-                                    <option value="Portalegre">Portalegre</option>
-                                    <option value="Porto">Porto</option>
-                                    <option value="Santarém">Santarém</option>
-                                    <option value="Setúbal">Setúbal</option>
-                                    <option value="Viana do Castelo">Viana do Castelo</option>
-                                    <option value="Vila Real">Vila Real</option>
-                                    <option value="Viseu">Viseu</option>
-                                    <option value="Açores">Açores</option>
-                                    <option value="Madeira">Madeira</option>
-                                </select>
-                                <span class="reservar-error-message" id="reservarDistritoError" role="alert"></span>
-                            </div>
-
-                            <div class="reservar-form-group">
-                                <label for="reservarAnimal" class="reservar-form-label">O seu melhor amigo é...</label>
-                                <select
-                                    id="reservarAnimal"
-                                    name="animal"
-                                    class="reservar-form-select"
-                                    required
-                                    aria-required="true"
-                                >
-                                    <option value="">Escolha uma opção</option>
-                                    <option value="Cão">🐕 Cão</option>
-                                    <option value="Gato">🐈 Gato</option>
-                                </select>
-                                <span class="reservar-error-message" id="reservarAnimalError" role="alert"></span>
-                            </div>
-
-                            <div class="reservar-form-checkboxes">
-                                <div class="reservar-checkbox-group">
-                                    <input
-                                        type="checkbox"
-                                        id="reservarPrivacy"
-                                        name="privacy"
-                                        class="reservar-checkbox"
-                                        required
-                                    >
-                                    <label for="reservarPrivacy" class="reservar-checkbox-label">
-                                        Li e aceito a <a href="politica-privacidade/privacidade.html" target="_blank" class="reservar-link">Política de Privacidade</a>
-                                    </label>
-                                </div>
-
-                                <div class="reservar-checkbox-group">
-                                    <input
-                                        type="checkbox"
-                                        id="reservarMarketing"
-                                        name="marketing"
-                                        class="reservar-checkbox"
-                                    >
-                                    <label for="reservarMarketing" class="reservar-checkbox-label">
-                                        Aceito receber comunicações sobre o lançamento da PATA
-                                    </label>
-                                </div>
-                            </div>
-
-                            <button type="submit" class="reservar-submit-button" id="reservarSubmitBtn">
-                                Entrar na lista de espera
-                            </button>
-
-                            <p style="font-size: 11px; color: #A9A9A9; text-align: center; margin-top: 8px; margin-bottom: 0;">
-                                Este site é protegido pelo reCAPTCHA
+                            <p style="font-size: 16px; font-family: 'Mona Sans', sans-serif; line-height: 1.5; color: #525252; text-align: center; margin: 12px 0 0;">A lista de espera está fechada por agora.</p>
+                            <p id="reservarWindowNote" style="font-size: 16px; font-family: 'Mona Sans', sans-serif; line-height: 1.5; color: #525252; text-align: center; margin: 12px 0 0;">
+                                Quem estiver na lista tem uma janela exclusiva de 24 horas para o preço de fundador, enquanto houver lugares (500).
                             </p>
-
                             <div class="reservar-form-footer">
-                                <p class="reservar-footer-text">Veterinários licenciados OMV &nbsp; Dados protegidos RGPD &nbsp; Projeto apoiado IAPMEI</p>
+                                <p class="reservar-footer-text">Veterinários inscritos na OMV</p>
                             </div>
                         </div>
-                    </form>
+                    </div>
                 </div>
 
                 <div class="reservar-right-column">
@@ -2268,7 +1883,7 @@ Em 47 segundos, está em videochamada com a Dra. Ana.  Ela vê o Max, faz pergun
                                             src/img/images/header_image1-768.jpg 768w"
                                     type="image/jpeg">
                                 <img src="src/img/images/header_image1-1440.jpg"
-                                     alt="Veterinária PATA"
+                                     alt="Veterinária com um animal ao colo"
                                      width="600"
                                      height="505"
                                      loading="lazy"
@@ -2286,7 +1901,7 @@ Em 47 segundos, está em videochamada com a Dra. Ana.  Ela vê o Max, faz pergun
                                             src/img/images/header_image2-768.jpg 768w"
                                     type="image/jpeg">
                                 <img src="src/img/images/header_image2-1440.jpg"
-                                     alt="Veterinário PATA"
+                                     alt="Veterinário com um animal ao colo"
                                      width="600"
                                      height="505"
                                      loading="lazy"
@@ -2304,7 +1919,7 @@ Em 47 segundos, está em videochamada com a Dra. Ana.  Ela vê o Max, faz pergun
                                             src/img/images/header_image3-768.jpg 768w"
                                     type="image/jpeg">
                                 <img src="src/img/images/header_image3-1440.jpg"
-                                     alt="Consulta veterinária PATA"
+                                     alt="Veterinária com um animal"
                                      width="600"
                                      height="505"
                                      loading="lazy"
@@ -2313,41 +1928,11 @@ Em 47 segundos, está em videochamada com a Dra. Ana.  Ela vê o Max, faz pergun
                             </picture>
                         </div>
                     </div>
-
-                    <div class="reservar-info-cards">
-                        
-                        <div class="reservar-info-card">
-                            <h3 class="reservar-card-title">O que acontece depois:</h3>
-                            <ol class="reservar-card-list">
-                                <li>Recebe email de confirmação (verifique spam)</li>
-                                <li>Enviamos atualizações mensais sobre o desenvolvimento</li>
-                                <li>Será notificado 48h antes do lançamento</li>
-                                <li>Terá 24h de vantagem para ativar os benefícios</li>
-                            </ol>
-                        </div>
-
-                        <div class="reservar-info-card">
-                            <h3 class="reservar-card-title">Problemas com o formulário?</h3>
-                            <p class="reservar-card-text">
-                                Problemas com o formulário? Envie email para
-                                <a href="mailto:ola@pata.care" class="reservar-link">ola@pata.care</a>
-                                com o assunto "Lista de Espera" e incluiremos manualmente.
-                            </p>
-                        </div>
-                    </div>
                 </div>
             </div>
         </section>
 
-        <div id="reservarSuccessModal" class="reservar-modal" role="dialog" aria-modal="true" aria-hidden="true">
-            <div class="reservar-modal-overlay"></div>
-            <div class="reservar-modal-content">
-                <div class="reservar-modal-icon">✓</div>
-                <h2 class="reservar-modal-title">Formulário enviado com sucesso!</h2>
-                <p class="reservar-modal-text">Verifique o seu email.</p>
-                <button class="reservar-modal-button" onclick="closeReservarModal()">Fechar</button>
-            </div>
-        </div>
+        
 
         <section id="joinus3" class="joinus3-section" data-name="CTA" data-node-id="296:3057">
 
@@ -2365,69 +1950,17 @@ Em 47 segundos, está em videochamada com a Dra. Ana.  Ela vê o Max, faz pergun
                     </div>
 
                     <div class="joinus3-text-container" data-node-id="296:3061">
-                        <h2 class="joinus3-title" data-node-id="296:3062">Ele confia em si.
-Agora pode confiar em nós.</h2>
-                        <p class="joinus3-subtitle" data-node-id="296:3063">Acesso imediato a veterinários. 24/7. Sem stress. Sem custos proibitivos.  Sem deslocações às três da manhã. Isto não é ficção.  Está iminente. E pode ser dos primeiros.</p>
+                        <h2 class="joinus3-title" data-node-id="296:3062">Ele confia em ti.
+Agora podes confiar em nós.</h2>
+                        <p class="joinus3-subtitle" data-node-id="296:3063">Acesso a veterinários. Sem stress. Sem custos proibitivos. Sem sair de casa. Está quase a chegar.</p>
                     </div>
                 </div>
 
-                <div class="joinus3-stats-container" data-node-id="296:3064">
-                    
-                    <div class="joinus3-stat-card" data-node-id="296:3065">
-                        <div class="joinus3-stat-icon" data-name="zero risco" data-node-id="296:3066">
-                            <img src="src/img/icons/zero risco_branco.svg"
-                                 alt="0%"
-                                 class="icon-svg"
-                                 data-node-id="337:3451"
-                                 width="64"
-                                 height="64">
-                        </div>
-                        <div class="joinus3-stat-badge" data-name="statistics hover" data-node-id="296:3067">
-                            <p class="joinus3-stat-badge-text" data-node-id="I296:3067;25:841">Zero</p>
-                        </div>
-                        <p class="joinus3-stat-label" data-node-id="296:3068">Risco</p>
-                    </div>
-
-                    <div class="joinus3-stat-card" data-node-id="296:3069">
-                        <div class="joinus3-stat-icon" data-name="zero custo" data-node-id="296:3070">
-                            <img src="src/img/icons/zero custo_branco.svg"
-                                 alt="0€"
-                                 class="icon-svg"
-                                 data-node-id="337:3451"
-                                 width="64"
-                                 height="64">
-                        </div>
-                        <div class="joinus3-stat-badge" data-name="statistics hover" data-node-id="296:3071">
-                            <p class="joinus3-stat-badge-text" data-node-id="I296:3071;25:841">Zero</p>
-                        </div>
-                        <p class="joinus3-stat-label" data-node-id="296:3072">custo agora</p>
-                    </div>
-
-                    <div class="joinus3-stat-card" data-node-id="296:3073">
-                        <div class="joinus3-stat-icon" data-name="100 beneficios depois 1" data-node-id="296:3074">
-                            <img src="src/img/icons/100 beneficios depois 1_branco.svg"
-                                 alt="100%"
-                                 class="icon-svg"
-                                 data-node-id="337:3455"
-                                 width="64"
-                                 height="64">
-                        </div>
-                        <div class="joinus3-stat-badge" data-name="statistics hover" data-node-id="296:3075">
-                            <p class="joinus3-stat-badge-text" data-node-id="I296:3075;25:841">100%</p>
-                        </div>
-                        <p class="joinus3-stat-label" data-node-id="296:3076">de benefícios depois</p>
-                    </div>
-                </div>
-
-                <a href="#reservar" class="joinus3-cta-button" data-name="Button_pata" data-node-id="296:3077">
-                    <span class="joinus3-cta-text" data-node-id="296:3079">Reservar lugar agora</span>
-                </a>
-
-                <p class="joinus3-ps-text" data-node-id="296:3081">P.S. Lembra-se daquele momento às três da manhã quando  o seu patudo não estava bem e não sabia o que fazer? Quando o Google  só aumentava a ansiedade? Nunca mais. A PATA está quase pronta.</p>
+                <p class="joinus3-ps-text" data-node-id="296:3081">P.S. Lembras-te daquele momento em que o teu patudo não estava bem e não sabias o que fazer? Quando o Google só aumentava a ansiedade? A PATA está quase pronta.</p>
 
                 <div class="joinus3-pricing-card" data-name="statistics hover" data-node-id="296:3082">
-                    <p class="joinus3-pricing-text" data-node-id="296:3083">Imagine: daqui a 6 meses, às 3h da manhã, o mesmo acontece.  Mas desta vez, abre a app, vê o veterinário, recebe a resposta.  Volta a dormir. </p>
-                    <p class="joinus3-pricing-highlight" data-node-id="296:3084">Isso vale €12,99/mês?</p>
+                    <p class="joinus3-pricing-text" data-node-id="296:3083">Imagina: daqui a uns meses, o mesmo acontece. Mas desta vez abres a app, pedes um slot e falas com um veterinário. </p>
+                    <p class="joinus3-pricing-highlight" data-node-id="296:3084">Isso vale €9,99 por mês?</p>
                 </div>
             </div>
         </section>
@@ -2442,7 +1975,7 @@ Agora pode confiar em nós.</h2>
                     <img src="src/img/icons/logo_signature_branco.svg" alt="PATA Logo" class="footer-logo" width="142" height="48" loading="lazy"
                                     decoding="async">
                 </a>
-                <p class="footer-tagline" data-node-id="337:3470">Porque o amor não tem horários</p>
+                <p class="footer-tagline" data-node-id="337:3470">Porque o amor merece cuidado</p>
 
                 <div class="footer-social" data-name="Social Icons" data-node-id="337:3471">
                     <a href="https://www.instagram.com/pata_care/" class="footer-social-link" aria-label="Instagram" data-name="instagram" data-node-id="337:3472" target="_blank" rel="noopener noreferrer">
@@ -2466,23 +1999,29 @@ Agora pode confiar em nós.</h2>
             </div>
 
             <div class="footer-links-section" data-node-id="337:3481">
-                <p class="footer-links-title" data-node-id="337:3482">Quick Links</p>
+                <p class="footer-links-title" data-node-id="337:3482">Ligações rápidas</p>
                 <div class="footer-links" data-node-id="337:3483">
                     <a href="#problem1" class="footer-link" data-node-id="337:3484">Problema</a>
 
                     <a href="#solution1" class="footer-link" data-node-id="337:3485">Solução</a>
-                    <a href="#joinus1" class="footer-link" data-node-id="337:3486">Junte-se a nós</a>
-                    <a href="#reservar" class="footer-link" data-node-id="337:3487">Reservar</a>
+                    <a href="#joinus1" class="footer-link" data-node-id="337:3486">Junta-te a nós</a>
                 </div>
             </div>
         </div>
 
         <div class="footer-bottom" data-node-id="337:3488">
             <div class="footer-copyright-section" data-node-id="337:3489">
-                <p class="footer-copyright" data-node-id="337:3490">© 2025 PATA. Feito em Portugal para patudos de todo o mundo.</p>
-                <p class="footer-legal" data-node-id="337:3491">PATA Telemedicina Veterinária Lda. | Projeto apoiado pelo StartUP Voucher IAPMEI</p>
+                <p class="footer-copyright" data-node-id="337:3490">© 2026 PATA. Feito em Portugal para patudos de todo o mundo.</p>
             </div>
-            <p class="footer-disclaimer" data-node-id="337:3492">A PATA oferecerá serviços de telemedicina veterinária complementares. Não substitui cuidados presenciais quando necessário. Em emergências graves, procure sempre uma clínica veterinária.</p>
+            <p class="footer-disclaimer" data-node-id="337:3492">A PATA presta aconselhamento veterinário por vídeo e não substitui a clínica. Numa emergência, vai de imediato a um centro de atendimento médico-veterinário com serviço de urgência.</p>
+            <!-- legal-footer:start -->
+<div class="legal-footer">
+<nav class="legal-links" aria-label="Informação legal">
+<a href="/politica-privacidade/">Política de privacidade</a>
+<a href="https://www.livroreclamacoes.pt" target="_blank" rel="noopener">Livro de Reclamações</a>
+</nav>
+</div>
+<!-- legal-footer:end -->
         </div>
     </footer>
 
@@ -2494,7 +2033,7 @@ Agora pode confiar em nós.</h2>
     <button
       id="scroll-to-top-button"
       class="scroll-to-top-btn"
-      aria-label="Scroll to top"
+      aria-label="Voltar ao topo"
       hidden
     >
       
@@ -2605,7 +2144,7 @@ Agora pode confiar em nós.</h2>
           if (lazyScriptLoaded) return;
           lazyScriptLoaded = true;
           const s = document.createElement('script');
-          s.src = './src/js/dist/scripts-lazy.min.js';
+          s.src = './src/js/dist/scripts-lazy.min.js?v=a1';
           document.body.appendChild(s);
         }
 
@@ -2625,40 +2164,8 @@ Agora pode confiar em nós.</h2>
       })();
     </script>
 
-    <script data-cfasync="false">
-      // Lazy load reCAPTCHA using IntersectionObserver (800px before visible)
-      let recaptchaLoaded = false;
-      function loadRecaptcha() {
-        if (recaptchaLoaded) return;
-        recaptchaLoaded = true;
-        const script = document.createElement('script');
-        script.src = 'https://www.google.com/recaptcha/api.js?render=6LdhUGksAAAAAGo00t0qqOVlMKO9qWahRmuto9jX';
-        script.async = true;
-        document.head.appendChild(script);
-        console.log('📧 reCAPTCHA loaded lazily');
-      }
 
-      // Use IntersectionObserver for preloading when reservar section approaches
-      window.addEventListener('DOMContentLoaded', function() {
-        const reservarSection = document.querySelector('.reservar-section') || document.querySelector('#reservar');
-        if (reservarSection) {
-          const recaptchaObserver = new IntersectionObserver(function(entries) {
-            if (entries[0].isIntersecting) {
-              loadRecaptcha();
-              recaptchaObserver.disconnect();
-            }
-          }, { rootMargin: '800px' });
-          recaptchaObserver.observe(reservarSection);
-        }
 
-        // Fallback: also load on form focus for safety
-        const formInputs = document.querySelectorAll('#reservar input, #reservar textarea, #reservar select');
-        formInputs.forEach(function(input) {
-          input.addEventListener('focus', loadRecaptcha, { once: true });
-        });
-      });
-    </script>
 
-    <script type="text/javascript" data-cmp-ab="1" src="https://cdn.consentmanager.net/delivery/autoblocking/9f87e56a620e6.js" data-cmp-host="c.delivery.consentmanager.net" data-cmp-cdn="cdn.consentmanager.net" data-cmp-codesrc="0"></script>
 </body>
 </html>
