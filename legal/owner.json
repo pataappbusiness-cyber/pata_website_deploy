@@ -1,0 +1,51 @@
+{
+  "effective_date": null,
+  "identity": {
+    "name": null,
+    "nif": null,
+    "address": null,
+    "phone": null
+  },
+  "mailboxes_confirmed": {
+    "ola": false,
+    "privacidade": false
+  },
+  "release_2_in_production": false,
+  "launch": {
+    "4": false,
+    "6": false,
+    "8": false,
+    "10": false,
+    "11": false,
+    "12": false,
+    "13": false,
+    "14": false,
+    "17": false,
+    "20": false,
+    "22": false,
+    "23": false,
+    "26": false,
+    "27": false,
+    "28": false,
+    "29": false,
+    "33": false,
+    "36": false,
+    "45": false,
+    "46": false,
+    "47": false,
+    "48": false,
+    "52": false,
+    "55": false,
+    "59": false,
+    "62": false,
+    "65": false,
+    "66": false,
+    "71": false,
+    "72": false,
+    "73": false,
+    "74": false,
+    "75": false,
+    "80": false,
+    "84": false
+  }
+}
