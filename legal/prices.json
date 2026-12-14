@@ -129,8 +129,6 @@
     "poupanca_anual_urgentes": 60
   },
   "external": {
-    "urgencia_noturna": 70.9,
-    "caso_emergencia_min": 300,
     "zero": 0
   }
 }
