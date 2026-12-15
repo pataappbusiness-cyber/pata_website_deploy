@@ -1,0 +1,134 @@
+{
+  "taken_at": "2026-12-13",
+  "founder_cap": 500,
+  "vat_mention": "IVA - Regime de Isenção",
+  "slots": {
+    "agendado": 10.99,
+    "urgente": 12.99,
+    "extra_subscritor": 9.99
+  },
+  "plans": [
+    {
+      "code": "founder_annual",
+      "included_slots_per_cycle": 1,
+      "intro_periods": null,
+      "is_founder": true,
+      "modality": "annual",
+      "price_intro_recurring": null,
+      "price_steady_recurring": null,
+      "price_upfront": 95.88,
+      "steady_interval": "annual",
+      "unlock_rule": {
+        "type": "prepaid_monthly"
+      }
+    },
+    {
+      "code": "founder_monthly",
+      "included_slots_per_cycle": 1,
+      "intro_periods": 3,
+      "is_founder": true,
+      "modality": "monthly",
+      "price_intro_recurring": 7.99,
+      "price_steady_recurring": 9.99,
+      "price_upfront": null,
+      "steady_interval": "monthly",
+      "unlock_rule": {
+        "n": 3,
+        "type": "nth_payment"
+      }
+    },
+    {
+      "code": "founder_quarterly",
+      "included_slots_per_cycle": 1,
+      "intro_periods": null,
+      "is_founder": true,
+      "modality": "quarterly",
+      "price_intro_recurring": null,
+      "price_steady_recurring": 29.97,
+      "price_upfront": 23.97,
+      "steady_interval": "quarterly",
+      "unlock_rule": {
+        "type": "prepaid_monthly"
+      }
+    },
+    {
+      "code": "postlaunch_annual",
+      "included_slots_per_cycle": 1,
+      "intro_periods": null,
+      "is_founder": false,
+      "modality": "annual",
+      "price_intro_recurring": null,
+      "price_steady_recurring": 143.88,
+      "price_upfront": null,
+      "steady_interval": "annual",
+      "unlock_rule": {
+        "type": "prepaid_monthly"
+      }
+    },
+    {
+      "code": "postlaunch_monthly",
+      "included_slots_per_cycle": 1,
+      "intro_periods": null,
+      "is_founder": false,
+      "modality": "monthly",
+      "price_intro_recurring": null,
+      "price_steady_recurring": 14.99,
+      "price_upfront": null,
+      "steady_interval": "monthly",
+      "unlock_rule": {
+        "n": 3,
+        "type": "nth_payment"
+      }
+    },
+    {
+      "code": "postlaunch_quarterly",
+      "included_slots_per_cycle": 1,
+      "intro_periods": null,
+      "is_founder": false,
+      "modality": "quarterly",
+      "price_intro_recurring": null,
+      "price_steady_recurring": 38.97,
+      "price_upfront": null,
+      "steady_interval": "quarterly",
+      "unlock_rule": {
+        "type": "prepaid_monthly"
+      }
+    }
+  ],
+  "shipping": [
+    {
+      "max_kg": 4,
+      "min_kg": 0,
+      "price": 3.9
+    },
+    {
+      "max_kg": 10,
+      "min_kg": 4,
+      "price": 5.9
+    },
+    {
+      "max_kg": 15,
+      "min_kg": 10,
+      "price": 6.9
+    },
+    {
+      "max_kg": 25,
+      "min_kg": 15,
+      "price": 9.9
+    },
+    {
+      "max_kg": null,
+      "min_kg": 25,
+      "price": 14.9
+    }
+  ],
+  "derived": {
+    "doze_agendados": 131.88,
+    "doze_urgentes": 155.88,
+    "poupanca_anual_agendados": 36,
+    "poupanca_anual_urgentes": 60
+  },
+  "external": {
+    "zero": 0
+  }
+}
