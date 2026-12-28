@@ -5,16 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
 
     <link rel="preconnect" href="https://media.pata.care" crossorigin>
-    <link rel="preconnect" href="https://fonts.bunny.net" crossorigin>
 
     <link rel="dns-prefetch" href="https://media.pata.care">
-    <link rel="dns-prefetch" href="https://fonts.bunny.net">
     <link rel="stylesheet" href="./legal/legal.css">
 
     <!-- Preload ALL critical fonts for hero section -->
-    <link rel="preload" href="https://fonts.bunny.net/mona-sans/files/mona-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="https://fonts.bunny.net/mona-sans/files/mona-sans-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="https://fonts.bunny.net/mona-sans/files/mona-sans-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="./src/fonts/mona-sans/MonaSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="./src/fonts/mona-sans/MonaSans-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="./src/fonts/mona-sans/MonaSans-Bold.woff2" as="font" type="font/woff2" crossorigin>
 
     <!-- Preload critical script for faster LCP -->
     <link rel="preload" href="./src/js/dist/scripts-critical.min.js" as="script">
@@ -27,14 +25,14 @@
 
     <title>PATA | Aconselhamento veterinário por vídeo</title>
     <meta name="title" content="PATA | Aconselhamento veterinário por vídeo">
-    <meta name="description" content="Aconselhamento veterinário por vídeo para o teu cão ou gato, e loja de ração, suplementos e produtos de higiene. Em Portugal.">
+    <meta name="description" content="A app PATA abre em janeiro de 2027: aconselhamento veterinário por vídeo para o teu cão ou gato, e loja de ração, suplementos e produtos de higiene. Em Portugal.">
     <meta name="keywords" content="veterinário online, aconselhamento veterinário, cuidados animais, cão, gato, Portugal">
     <link rel="canonical" href="https://pata.care/">
 
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://pata.care/">
     <meta property="og:title" content="PATA | Aconselhamento veterinário por vídeo">
-    <meta property="og:description" content="Aconselhamento veterinário por vídeo para o teu cão ou gato, sem sair de casa.">
+    <meta property="og:description" content="Aconselhamento veterinário por vídeo para o teu cão ou gato, sem sair de casa. A app abre em janeiro de 2027.">
     <meta property="og:image" content="https://pata.care/metadata/facebook/facebook-min.jpg">
     <meta property="og:locale" content="pt_PT">
     <meta property="og:site_name" content="PATA">
@@ -43,7 +41,7 @@
     <meta property="twitter:card" content="summary_large_image">
     <meta property="twitter:url" content="https://pata.care/">
     <meta property="twitter:title" content="PATA | Aconselhamento veterinário por vídeo">
-    <meta property="twitter:description" content="Aconselhamento veterinário por vídeo.">
+    <meta property="twitter:description" content="Aconselhamento veterinário por vídeo. A app abre em janeiro de 2027.">
     <meta property="twitter:image" content="https://pata.care/metadata/twitter/twitter-min.jpg">
 
     <link rel="icon" type="image/svg+xml" href="./src/img/icons/logo.svg">
@@ -59,7 +57,7 @@
         "@context": "https://schema.org",
         "@type": "VeterinaryCare",
         "name": "PATA",
-        "description": "Aconselhamento veterinário por vídeo em Portugal",
+        "description": "Aconselhamento veterinário por vídeo em Portugal. A app abre em janeiro de 2027.",
         "url": "https://pata.care",
         "logo": "https://pata.care/src/img/icons/logo_signature.svg",
         
@@ -73,20 +71,6 @@
             "https://www.facebook.com/share/1GAQaB476B/",
             "https://www.linkedin.com/company/pata-care",
             "https://www.tiktok.com/@pata_care?_r=1&_t=ZG-93NL9YfWR2e"
-        ],
-        "offers": [
-            {
-                "@type": "Offer",
-                "name": "Slot de aconselhamento veterinário agendado",
-                "price": "10.99",
-                "priceCurrency": "EUR"
-            },
-            {
-                "@type": "Offer",
-                "name": "Slot de aconselhamento veterinário urgente",
-                "price": "12.99",
-                "priceCurrency": "EUR"
-            }
         ]
     }
     </script>
@@ -95,7 +79,7 @@
         /* Mona Sans Regular (400) */
         @font-face {
             font-family: 'Mona Sans';
-            src: url('https://fonts.bunny.net/mona-sans/files/mona-sans-latin-400-normal.woff2') format('woff2');
+            src: url('./src/fonts/mona-sans/MonaSans-Regular.woff2') format('woff2');
             font-weight: 400;
             font-style: normal;
             font-display: swap;
@@ -104,7 +88,7 @@
         /* Mona Sans SemiBold (600) */
         @font-face {
             font-family: 'Mona Sans';
-            src: url('https://fonts.bunny.net/mona-sans/files/mona-sans-latin-600-normal.woff2') format('woff2');
+            src: url('./src/fonts/mona-sans/MonaSans-SemiBold.woff2') format('woff2');
             font-weight: 600;
             font-style: normal;
             font-display: swap;
@@ -113,7 +97,7 @@
         /* Mona Sans Bold (700) */
         @font-face {
             font-family: 'Mona Sans';
-            src: url('https://fonts.bunny.net/mona-sans/files/mona-sans-latin-700-normal.woff2') format('woff2');
+            src: url('./src/fonts/mona-sans/MonaSans-Bold.woff2') format('woff2');
             font-weight: 700;
             font-style: normal;
             font-display: swap;
@@ -700,9 +684,17 @@
                 <a href="#solution1" class="navbar-link">Solução</a>
                 <a href="#joinus1" class="navbar-link">Junta-te a nós</a>
                 
+                <button class="navbar-cta-button navbar-cta-mobile">
+                    <span>Reservar</span>
+                </button>
+                
             </nav>
 
-            <div class="navbar-buttons"></div>
+            <div class="navbar-buttons">
+                <button class="navbar-cta-button">
+                    <span>Reservar</span>
+                </button>
+            </div>
 
             <button class="navbar-toggle" id="navbarToggle"
                     aria-label="Abrir menu de navegação"
@@ -734,13 +726,13 @@
             <div class="header-container">
 
                 <div class="header-content">
-                    <div class="header-launch">Lançamento: 2026</div>
                     <h1 class="header-title">
                         <span class="header-title-white">
                             O teu patudo não está bem.<br>
                         </span>
                         <span class="header-title-orange">E agora?</span>
                     </h1>
+                    <p class="lancamento">Lançamento: Janeiro 2027</p>
                 </div>
 
                 <div class="header-visual-container">
@@ -752,7 +744,7 @@
                                 <source srcset="./src/img/new_images/cao_medico.webp" type="image/webp">
                                 <img
                                     src="./src/img/new_images/cao_medico.png"
-                                    alt="Cão com médico veterinário"
+                                    alt="Cão com um estetoscópio"
                                     class="pill-image"
                                     loading="eager"
                                     decoding="async"
@@ -843,12 +835,13 @@
 
                     <div class="problem2-text-group">
                         
-                        <p class="problem2-story">O Max vomitou duas vezes. Abres a app PATA e pedes um slot urgente.
+                        <p class="problem2-story">O Max vomitou duas vezes. Quando a app PATA estiver aberta, vais poder ver se há um veterinário a atender e pedir um slot urgente.
 
-Falas por vídeo com um veterinário. Vê o Max, faz-te perguntas e diz-te o que fazer em casa, o que vigiar e quando deve ser visto presencialmente. Se for preciso, encaminha-te para uma clínica.</p>
+Quando chegar a tua vez, vais falar por vídeo com o veterinário. Ele vai ver o Max, fazer-te perguntas e dizer-te o que fazer em casa, o que vigiar e quando deve ser visto presencialmente. Se for preciso, vai encaminhar-te para uma clínica.</p>
 
-                        <p class="problem2-conclusion">E sabes o que fazer a seguir.</p>
-                        <p class="problem2-story">Para dúvidas que não são emergências, falar com um veterinário por vídeo custa <span data-preco="slots.urgente">€12,99</span>.</p>
+                        <p class="problem2-conclusion">E vais saber o que fazer a seguir.</p>
+
+                        <p class="problem2-story">Para dúvidas que não são emergências, falar com um veterinário por vídeo vai custar <span data-preco="slots.urgente">€12,99</span>.</p>
                     </div>
 
                 </div>
@@ -1040,14 +1033,14 @@ Falas por vídeo com um veterinário. Vê o Max, faz-te perguntas e diz-te o que
                             </div>
 
                             <div class="solution1-card-column">
-                                <p>Poupas, se usares os 12:</p>
+                                <p>Vais poupar, se usares os 12:</p>
                                 <p>€36</p>
                             </div>
 
                         </div>
 
                         <p class="solution1-card-disclaimer">
-                            * Plano anual pago de uma vez em cada ano, com renovação automática. Também há trimestral <em>(€23,97 no 1.º trimestre, depois €29,97) e mensal (€7,99 nos 3 primeiros pagamentos, depois €9,99).</em> A comparação é com 12 slots avulsos agendados (€10,99); com slots urgentes (<span data-preco="slots.urgente">€12,99</span>) a diferença é de <span data-preco="derived.poupanca_anual_urgentes">€60</span>.
+                            * Plano anual pago de uma vez em cada ano, com renovação automática. Também vai haver trimestral <em>(€23,97 no 1.º trimestre, depois €29,97) e mensal (€7,99 nos 3 primeiros pagamentos, depois €9,99).</em> A comparação é com 12 slots avulsos agendados (€10,99); com slots urgentes (<span data-preco="slots.urgente">€12,99</span>) a diferença é de <span data-preco="derived.poupanca_anual_urgentes">€60</span>.
                         </p>
 
                     </div>
@@ -1090,7 +1083,7 @@ Falas por vídeo com um veterinário. Vê o Max, faz-te perguntas e diz-te o que
                             <p class="comparison-label">Disponibilidade</p>
                         </div>
                         <div class="table-cell pata-cell">
-                            <p>Horário a anunciar</p>
+                            <p>Vai depender dos veterinários que estiverem a atender</p>
                         </div>
                         <div class="table-cell regular-cell">
                             <p>Horário comercial</p>
@@ -1151,7 +1144,7 @@ Falas por vídeo com um veterinário. Vê o Max, faz-te perguntas e diz-te o que
                             <p class="comparison-label">Exame físico</p>
                         </div>
                         <div class="table-cell pata-cell">
-                            <p>✕ Encaminha para uma clínica</p>
+                            <p>✕ Vai encaminhar para uma clínica</p>
                         </div>
                         <div class="table-cell regular-cell">
                             <p>✓ Completo</p>
@@ -1168,7 +1161,7 @@ Falas por vídeo com um veterinário. Vê o Max, faz-te perguntas e diz-te o que
                             <p>Stress do animal</p>
                         </div>
                         <div class="table-cell pata-cell">
-                            <p>Menos stress: o animal fica em casa</p>
+                            <p>Menos stress: o animal vai ficar em casa</p>
                         </div>
                         <div class="table-cell regular-cell">
                             <p>Elevado (viagem)</p>
@@ -1199,7 +1192,7 @@ Falas por vídeo com um veterinário. Vê o Max, faz-te perguntas e diz-te o que
 
             <div class="solution2-footer">
                 <p class="footer-title">A nossa posição:</p>
-                <p class="footer-text">A PATA não substitui a clínica veterinária, complementa-a. Se o teu animal precisar de ser observado, o veterinário encaminha-te para uma clínica.</p>
+                <p class="footer-text">A PATA não vai substituir a clínica veterinária, vai complementá-la. Se o teu animal precisar de ser observado, o veterinário vai encaminhar-te para uma clínica, e vais poder mostrar lá o relatório em PDF.</p>
             </div>
 
         </section>
@@ -1211,7 +1204,7 @@ Falas por vídeo com um veterinário. Vê o Max, faz-te perguntas e diz-te o que
                 <div class="solution4-header">
                     <p class="solution4-label">Solução</p>
                     <h2 class="solution4-title">E se existisse uma forma diferente?</h2>
-                    <p class="solution4-subtitle">A PATA não é apenas uma app. É saber que tens um veterinário com quem falar, sem sair de casa.</p>
+                    <p class="solution4-subtitle">A PATA não vai ser apenas uma app. Vai ser poderes falar com um veterinário sem sair de casa, nas horas em que ele estiver a atender.</p>
                 </div>
 
                 <div class="solution4-cards">
@@ -1249,7 +1242,7 @@ Falas por vídeo com um veterinário. Vê o Max, faz-te perguntas e diz-te o que
                                     <img src="./src/img/icons/AI.svg" alt="AI" width="54" height="54">
                                 </div>
                                 <p class="small-card-title">PATA AI</p>
-                                <p class="small-card-text">Assistente que ajuda a descrever sintomas antes do aconselhamento. Mais eficiência. Menos ansiedade.</p>
+                                <p class="small-card-text">Assistente que te vai ajudar a descrever sintomas antes do aconselhamento. Mais eficiência. Menos ansiedade.</p>
                             </div>
 
                             <div class="small-card">
@@ -1258,7 +1251,7 @@ Falas por vídeo com um veterinário. Vê o Max, faz-te perguntas e diz-te o que
                                     <img src="./src/img/icons/24_7.svg" alt="Calendário" width="54" height="54">
                                 </div>
                                 <p class="small-card-title">Aconselhamento por vídeo</p>
-                                <p class="small-card-text">Acompanhamento, dúvidas e sintomas iniciais. Marca num dos horários disponíveis, de onde estiveres.</p>
+                                <p class="small-card-text">Acompanhamento, dúvidas e sintomas iniciais. Vais poder marcar num dos horários disponíveis, de onde estiveres em Portugal.</p>
                             </div>
 
                             <div class="small-card">
@@ -1267,7 +1260,7 @@ Falas por vídeo com um veterinário. Vê o Max, faz-te perguntas e diz-te o que
                                     <img src="./src/img/icons/hospital 1.svg" alt="Hospital" width="54" height="54">
                                 </div>
                                 <p class="small-card-title">Slot urgente</p>
-                                <p class="small-card-text">O teu patudo não está bem? Entra na fila urgente e fala por vídeo com um veterinário, conforme a disponibilidade. Numa emergência, vai logo a uma clínica.</p>
+                                <p class="small-card-text">Quando o teu patudo não estiver bem, vais poder entrar na fila urgente e falar por vídeo com um veterinário, conforme a disponibilidade. Até à abertura, e sempre que for uma emergência, vai logo a uma clínica.</p>
                             </div>
 
                         </div>
@@ -1284,7 +1277,7 @@ Falas por vídeo com um veterinário. Vê o Max, faz-te perguntas e diz-te o que
                                 </div>
                                 <h3 class="bottom-card-title">Loja PATA: produtos para o teu animal</h3>
                             </div>
-                            <p class="bottom-card-text">Ração, suplementos e produtos de higiene e bem-estar, entregues em tua casa. Vês os portes antes de pagar.</p>
+                            <p class="bottom-card-text">Ração, suplementos e produtos de higiene e bem-estar, que vão ser entregues em tua casa. Vais ver os portes antes de pagar.</p>
                             <picture>
                                 <source srcset="./src/img/new_images/loja_pata.webp" type="image/webp">
                                 <img src="./src/img/new_images/loja_pata.png"
@@ -1310,8 +1303,8 @@ Falas por vídeo com um veterinário. Vê o Max, faz-te perguntas e diz-te o que
             <div class="joinus1-container">
 
                 <div class="joinus1-header">
-                    <h2 class="joinus1-title">Os primeiros 500</h2>
-                    <p class="joinus1-subtitle">São co-criadores da PATA.</p>
+                    <h2 class="joinus1-title">Os primeiros 100</h2>
+                    <p class="joinus1-subtitle">Vão ser co-criadores da PATA.</p>
                 </div>
 
                 <div class="joinus1-top-cards" style="grid-template-columns:minmax(0,400px);justify-content:center">
@@ -1334,7 +1327,7 @@ Falas por vídeo com um veterinário. Vê o Max, faz-te perguntas e diz-te o que
                             <div class="card-divider"></div>
 
                             <div class="card-section">
-                                <h3 class="card-section-title">Preço normal depois dos 500:</h3>
+                                <h3 class="card-section-title">Preço normal depois dos 100:</h3>
 
                                 <div class="price-badge">
                                     <div class="price-inline">
@@ -1343,14 +1336,14 @@ Falas por vídeo com um veterinário. Vê o Max, faz-te perguntas e diz-te o que
                                     </div>
                                 </div>
 
-                                <p class="card-description">O preço de fundador fica bloqueado enquanto a subscrição durar.</p>
+                                <p class="card-description">O preço de fundador vai ficar bloqueado enquanto a subscrição durar.</p>
                             </div>
                         </div>
                     </div>
 
                 </div>
 
-                <h3 class="joinus1-middle-title">Como funciona o primeiro slot:</h3>
+                <h3 class="joinus1-middle-title">Como vai funcionar o primeiro slot:</h3>
 
                 <div class="joinus1-bottom-cards">
 
@@ -1361,12 +1354,12 @@ Falas por vídeo com um veterinário. Vê o Max, faz-te perguntas e diz-te o que
                             </div>
 
                             <div class="plan-info">
-                                <p class="plan-title">Primeiro slot</p>
+                                <p class="plan-title">Primeiro slot desbloqueado</p>
                                 <p class="plan-highlight">no dia 1</p>
                                 <p class="plan-title">depois 1 por mês</p>
                             </div>
 
-                            <p class="plan-footer-text">€23,97 no 1.º trimestre, depois €29,97 por trimestre<br>Pagas adiantado</p>
+                            <p class="plan-footer-text">€23,97 no 1.º trimestre, depois €29,97 por trimestre<br>Pagamento adiantado</p>
                         </div>
                     </div>
 
@@ -1385,14 +1378,14 @@ Falas por vídeo com um veterinário. Vê o Max, faz-te perguntas e diz-te o que
                                 </div>
 
                                 <div class="plan-info">
-                                    <p class="plan-title">Pagas adiantado</p>
+                                    <p class="plan-title">Pagamento adiantado</p>
                                     <p class="plan-number">12</p>
                                     <p class="plan-title">slots por ano</p>
                                 </div>
 
                                 <div class="plan-divider"></div>
 
-                                <p class="plan-footer-italic">€95,88 por ano, o equivalente a €7,99 por mês. Primeiro slot no dia 1, depois 1 por mês. O preço fica bloqueado enquanto a subscrição durar.</p>
+                                <p class="plan-footer-italic">€95,88 por ano, o equivalente a €7,99 por mês. Primeiro slot desbloqueado no dia 1, depois 1 por mês. O preço vai ficar bloqueado enquanto a subscrição durar.</p>
                             </div>
                         </div>
                     </div>
@@ -1405,7 +1398,7 @@ Falas por vídeo com um veterinário. Vê o Max, faz-te perguntas e diz-te o que
 
                             <div class="plan-info">
                                 <p class="plan-subtitle">3.º pagamento</p>
-                                <p class="plan-title">Desbloqueia</p>
+                                <p class="plan-title">Vai desbloquear</p>
                                 <p class="plan-number">1.º</p>
                                 <p class="plan-title">slot</p>
                             </div>
@@ -1439,7 +1432,7 @@ Falas por vídeo com um veterinário. Vê o Max, faz-te perguntas e diz-te o que
 
                         <div class="benefit-card-content">
                             <p class="benefit-card-title">1 slot por mês incluído</p>
-                            <p class="benefit-card-text">Urgente ou agendado, decide quando usar</p>
+                            <p class="benefit-card-text">Urgente ou agendado, nas horas em que o veterinário atender</p>
                         </div>
 
                         <div class="benefit-card-shadows"></div>
@@ -1476,8 +1469,7 @@ Falas por vídeo com um veterinário. Vê o Max, faz-te perguntas e diz-te o que
                         </div>
 
                         <div class="benefit-card-content">
-                            <p class="benefit-card-title">Acesso prioritário</p>
-                            <p class="benefit-card-text">A tua opinião molda o produto</p>
+                            <p class="benefit-card-title">A tua opinião vai moldar o produto</p>
                         </div>
 
                         <div class="benefit-card-shadows"></div>
@@ -1517,13 +1509,13 @@ Falas por vídeo com um veterinário. Vê o Max, faz-te perguntas e diz-te o que
                             
                             <img src="src/img/icons/adiar.svg" alt="" width="24" height="24">
                         </div>
-                        <p class="warning-card-title">Se esperares:</p>
+                        <p class="warning-card-title">Se esperares, depois da abertura:</p>
                     </div>
 
                     <div class="warning-card-content">
                         <p class="warning-card-text">
-                            Perdes o preço de fundador: passas a pagar €14,99 por mês, o preço normal, em vez de €9,99.<br>
-                            Perdes o preço bloqueado.
+                            Podes perder o preço de fundador: vais pagar €14,99 por mês, o preço normal, em vez de €9,99.<br>
+                            Podes perder o preço bloqueado.
                         </p>
                     </div>
 
@@ -1548,14 +1540,14 @@ Falas por vídeo com um veterinário. Vê o Max, faz-te perguntas e diz-te o que
 
                 <div class="faq-item">
                     <button class="faq-question-button" type="button">
-                        <span class="faq-question-text">A PATA substitui o veterinário presencial?</span>
+                        <span class="faq-question-text">A PATA vai substituir o veterinário presencial?</span>
                         <div class="faq-toggle-button">
                             <svg class="faq-arrow-icon"><use href="#faq-arrow"/></svg>
                         </div>
                     </button>
                     <div class="faq-answer">
                         <p class="faq-answer-text">
-                            Não. A PATA complementa a clínica veterinária. Serve para dúvidas sobre comportamento, alimentação ou sintomas iniciais. Em casos graves, vai logo a uma clínica.
+                            Não. A PATA vai complementar a clínica veterinária. Vai servir para dúvidas sobre comportamento, alimentação ou sintomas iniciais. Em casos graves, vai logo a uma clínica.
                         </p>
                     </div>
                 </div>
@@ -1564,14 +1556,14 @@ Falas por vídeo com um veterinário. Vê o Max, faz-te perguntas e diz-te o que
 
                 <div class="faq-item">
                     <button class="faq-question-button" type="button">
-                        <span class="faq-question-text">Os veterinários da PATA são licenciados?</span>
+                        <span class="faq-question-text">Os veterinários da PATA vão ser licenciados?</span>
                         <div class="faq-toggle-button">
                             <svg class="faq-arrow-icon"><use href="#faq-arrow"/></svg>
                         </div>
                     </button>
                     <div class="faq-answer">
                         <p class="faq-answer-text">
-                            Sim. Todos os veterinários da PATA estão inscritos na Ordem dos Médicos Veterinários.
+                            Sim. Todos os veterinários da PATA vão estar inscritos na Ordem dos Médicos Veterinários.
                         </p>
                     </div>
                 </div>
@@ -1580,7 +1572,7 @@ Falas por vídeo com um veterinário. Vê o Max, faz-te perguntas e diz-te o que
 
                 <div class="faq-item">
                     <button class="faq-question-button" type="button">
-                        <span class="faq-question-text">Quais animais a PATA atende?</span>
+                        <span class="faq-question-text">Que animais vai a PATA atender?</span>
                         <div class="faq-toggle-button">
                             <svg class="faq-arrow-icon"><use href="#faq-arrow"/></svg>
                         </div>
@@ -1596,7 +1588,7 @@ Falas por vídeo com um veterinário. Vê o Max, faz-te perguntas e diz-te o que
 
                 <div class="faq-item">
                     <button class="faq-question-button" type="button">
-                        <span class="faq-question-text">Posso usar a PATA numa emergência?</span>
+                        <span class="faq-question-text">Vou poder usar a PATA numa emergência?</span>
                         <div class="faq-toggle-button">
                             <svg class="faq-arrow-icon"><use href="#faq-arrow"/></svg>
                         </div>
@@ -1619,7 +1611,7 @@ Falas por vídeo com um veterinário. Vê o Max, faz-te perguntas e diz-te o que
                     </button>
                     <div class="faq-answer">
                         <p class="faq-answer-text">
-                            Se for preciso um exame físico ou exames como análises ou raio-X, o veterinário diz-te para ires a uma clínica e explica-te os próximos passos.
+                            Se for preciso um exame físico ou exames como análises ou raio-X, o veterinário vai dizer-te para ires a uma clínica e explicar-te os próximos passos.
                         </p>
                     </div>
                 </div>
@@ -1628,14 +1620,14 @@ Falas por vídeo com um veterinário. Vê o Max, faz-te perguntas e diz-te o que
 
                 <div class="faq-item">
                     <button class="faq-question-button" type="button">
-                        <span class="faq-question-text">Posso cancelar a subscrição quando quiser?</span>
+                        <span class="faq-question-text">Vou poder cancelar a subscrição quando quiser?</span>
                         <div class="faq-toggle-button">
                             <svg class="faq-arrow-icon"><use href="#faq-arrow"/></svg>
                         </div>
                     </button>
                     <div class="faq-answer">
                         <p class="faq-answer-text">
-                            Sim, podes cancelar a qualquer momento. O cancelamento tem efeito no fim do período já pago e manténs o acesso até lá.
+                            Sim, vais poder cancelar a qualquer momento. O cancelamento vai ter efeito no fim do período já pago, e vais manter o acesso até lá. O direito de livre resolução está nos <a href="/termos/">Termos e condições</a>.
                         </p>
                     </div>
                 </div>
@@ -1644,14 +1636,30 @@ Falas por vídeo com um veterinário. Vê o Max, faz-te perguntas e diz-te o que
 
                 <div class="faq-item">
                     <button class="faq-question-button" type="button">
-                        <span class="faq-question-text">Quando posso usar o meu primeiro slot?</span>
+                        <span class="faq-question-text">Quando vou poder usar o meu primeiro slot?</span>
                         <div class="faq-toggle-button">
                             <svg class="faq-arrow-icon"><use href="#faq-arrow"/></svg>
                         </div>
                     </button>
                     <div class="faq-answer">
                         <p class="faq-answer-text">
-                            Depende do plano. No trimestral e no anual, o primeiro slot fica disponível no dia 1 e depois tem 1 por mês. No mensal, o primeiro slot fica disponível no 3.º pagamento. Cada plano inclui 1 slot por mês, sem acumulação: o que não usar expira no fim do ciclo mensal de faturação.
+                            Vai depender do plano. No trimestral e no anual, o primeiro slot vai ficar disponível no dia 1, e depois vais ter 1 por mês. No mensal, o primeiro slot vai ficar disponível no 3.º pagamento. Cada plano vai incluir 1 slot por mês, sem acumulação: o que não usares vai expirar no fim do ciclo mensal de faturação.
+                        </p>
+                    </div>
+                </div>
+
+                <hr class="faq-separator" aria-hidden="true">
+
+                <div class="faq-item">
+                    <button class="faq-question-button" type="button">
+                        <span class="faq-question-text">Os meus dados estão seguros?</span>
+                        <div class="faq-toggle-button">
+                            <svg class="faq-arrow-icon"><use href="#faq-arrow"/></svg>
+                        </div>
+                    </button>
+                    <div class="faq-answer">
+                        <p class="faq-answer-text">
+                            A <a href="/politica-privacidade/">Política de privacidade</a> explica que dados tratamos, quem os recebe, durante quanto tempo os guardamos e que direitos tens.
                         </p>
                     </div>
                 </div>
@@ -1664,20 +1672,134 @@ Falas por vídeo com um veterinário. Vê o Max, faz-te perguntas e diz-te o que
             <div class="reservar-container">
                 
                 <div class="reservar-form-column">
-                    <div class="reservar-form-card">
+                    <form id="reservarForm" class="reservar-form-card" onsubmit="return false">
+                        
                         <div class="reservar-form-header">
-                            <h2 class="reservar-form-title">Lista de espera</h2>
+                            <h2 class="reservar-form-title">Reserve o seu lugar</h2>
+                            <p class="reservar-form-subtitle">Sem pagamento. Sem compromisso. Apenas acesso prioritário.</p>
+                            <p class="reservar-counter" style="opacity: 0; transition: opacity 0.4s ease;" aria-hidden="true">Restam <span id="remainingSpots"></span> de <span id="totalSpots"></span> lugares de fundador</p>
                         </div>
+
                         <div class="reservar-form-fields">
-                            <p style="font-size: 16px; font-family: 'Mona Sans', sans-serif; line-height: 1.5; color: #525252; text-align: center; margin: 12px 0 0;">A lista de espera está fechada por agora.</p>
-                            <p id="reservarWindowNote" style="font-size: 16px; font-family: 'Mona Sans', sans-serif; line-height: 1.5; color: #525252; text-align: center; margin: 12px 0 0;">
-                                Quem estiver na lista tem uma janela exclusiva de 24 horas para o preço de fundador, enquanto houver lugares (500).
+                            
+                            <div class="reservar-form-group">
+                                <label for="reservarNome" class="reservar-form-label">Nome</label>
+                                <input
+                                    type="text"
+                                    id="reservarNome"
+                                    name="nome"
+                                    class="reservar-form-input"
+                                    placeholder="Como se chama?"
+                                    required
+                                    aria-required="true"
+                                >
+                                <span class="reservar-error-message" id="reservarNomeError" role="alert"></span>
+                            </div>
+
+                            <div class="reservar-form-group">
+                                <label for="reservarEmail" class="reservar-form-label">Email</label>
+                                <input
+                                    type="email"
+                                    id="reservarEmail"
+                                    name="email"
+                                    class="reservar-form-input"
+                                    placeholder="seuemail@exemplo.pt"
+                                    required
+                                    aria-required="true"
+                                >
+                                <span class="reservar-error-message" id="reservarEmailError" role="alert"></span>
+                            </div>
+
+                            <div class="reservar-form-group">
+                                <label for="reservarDistrito" class="reservar-form-label">Distrito</label>
+                                <select
+                                    id="reservarDistrito"
+                                    name="distrito"
+                                    class="reservar-form-select"
+                                    required
+                                    aria-required="true"
+                                >
+                                    <option value="">Selecione um distrito</option>
+                                    <option value="Aveiro">Aveiro</option>
+                                    <option value="Beja">Beja</option>
+                                    <option value="Braga">Braga</option>
+                                    <option value="Bragança">Bragança</option>
+                                    <option value="Castelo Branco">Castelo Branco</option>
+                                    <option value="Coimbra">Coimbra</option>
+                                    <option value="Évora">Évora</option>
+                                    <option value="Faro">Faro</option>
+                                    <option value="Guarda">Guarda</option>
+                                    <option value="Leiria">Leiria</option>
+                                    <option value="Lisboa">Lisboa</option>
+                                    <option value="Portalegre">Portalegre</option>
+                                    <option value="Porto">Porto</option>
+                                    <option value="Santarém">Santarém</option>
+                                    <option value="Setúbal">Setúbal</option>
+                                    <option value="Viana do Castelo">Viana do Castelo</option>
+                                    <option value="Vila Real">Vila Real</option>
+                                    <option value="Viseu">Viseu</option>
+                                    <option value="Açores">Açores</option>
+                                    <option value="Madeira">Madeira</option>
+                                </select>
+                                <span class="reservar-error-message" id="reservarDistritoError" role="alert"></span>
+                            </div>
+
+                            <div class="reservar-form-group">
+                                <label for="reservarAnimal" class="reservar-form-label">O seu melhor amigo é...</label>
+                                <select
+                                    id="reservarAnimal"
+                                    name="animal"
+                                    class="reservar-form-select"
+                                    required
+                                    aria-required="true"
+                                >
+                                    <option value="">Escolha uma opção</option>
+                                    <option value="Cão">🐕 Cão</option>
+                                    <option value="Gato">🐈 Gato</option>
+                                </select>
+                                <span class="reservar-error-message" id="reservarAnimalError" role="alert"></span>
+                            </div>
+
+                            <div class="reservar-form-checkboxes">
+                                <div class="reservar-checkbox-group">
+                                    <input
+                                        type="checkbox"
+                                        id="reservarPrivacy"
+                                        name="privacy"
+                                        class="reservar-checkbox"
+                                        required
+                                    >
+                                    <label for="reservarPrivacy" class="reservar-checkbox-label">
+                                        Li e aceito a <a href="https://pata.care/politica-privacidade/index.html" target="_blank" class="reservar-link">Política de Privacidade</a>
+                                    </label>
+                                </div>
+
+                                <div class="reservar-checkbox-group">
+                                    <input
+                                        type="checkbox"
+                                        id="reservarMarketing"
+                                        name="marketing"
+                                        class="reservar-checkbox"
+                                    >
+                                    <label for="reservarMarketing" class="reservar-checkbox-label">
+                                        Aceito receber comunicações sobre o lançamento da PATA
+                                    </label>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="reservar-submit-button" id="reservarSubmitBtn">
+                                Entrar na lista de espera
+                            </button>
+
+                            <p style="font-size: 11px; color: #A9A9A9; text-align: center; margin-top: 8px; margin-bottom: 0;">
+                                Este site é protegido pelo reCAPTCHA
                             </p>
+
                             <div class="reservar-form-footer">
-                                <p class="reservar-footer-text">Veterinários inscritos na OMV</p>
+                                <p class="reservar-footer-text">Os veterinários vão estar inscritos na OMV</p>
                             </div>
                         </div>
-                    </div>
+                    </form>
                 </div>
 
                 <div class="reservar-right-column">
@@ -1695,7 +1817,7 @@ Falas por vídeo com um veterinário. Vê o Max, faz-te perguntas e diz-te o que
                                             src/img/images/header_image1-768.jpg 768w"
                                     type="image/jpeg">
                                 <img src="src/img/images/header_image1-1440.jpg"
-                                     alt="Veterinária com um animal ao colo"
+                                     alt="Cão e gato"
                                      width="600"
                                      height="505"
                                      loading="lazy"
@@ -1713,7 +1835,7 @@ Falas por vídeo com um veterinário. Vê o Max, faz-te perguntas e diz-te o que
                                             src/img/images/header_image2-768.jpg 768w"
                                     type="image/jpeg">
                                 <img src="src/img/images/header_image2-1440.jpg"
-                                     alt="Veterinário com um animal ao colo"
+                                     alt="Veterinária a examinar um cão"
                                      width="600"
                                      height="505"
                                      loading="lazy"
@@ -1731,7 +1853,7 @@ Falas por vídeo com um veterinário. Vê o Max, faz-te perguntas e diz-te o que
                                             src/img/images/header_image3-768.jpg 768w"
                                     type="image/jpeg">
                                 <img src="src/img/images/header_image3-1440.jpg"
-                                     alt="Veterinária com um animal"
+                                     alt="Cão a olhar para um gato"
                                      width="600"
                                      height="505"
                                      loading="lazy"
@@ -1745,6 +1867,16 @@ Falas por vídeo com um veterinário. Vê o Max, faz-te perguntas e diz-te o que
         </section>
 
         
+
+        <div id="reservarSuccessModal" class="reservar-modal" role="dialog" aria-modal="true" aria-hidden="true">
+            <div class="reservar-modal-overlay"></div>
+            <div class="reservar-modal-content">
+                <div class="reservar-modal-icon">✓</div>
+                <h2 class="reservar-modal-title">Formulário enviado com sucesso!</h2>
+                <p class="reservar-modal-text">Verifique o seu email.</p>
+                <button class="reservar-modal-button" onclick="closeReservarModal()">Fechar</button>
+            </div>
+        </div>
 
         <section id="joinus3" class="joinus3-section" data-name="CTA" data-node-id="296:3057">
 
@@ -1763,15 +1895,19 @@ Falas por vídeo com um veterinário. Vê o Max, faz-te perguntas e diz-te o que
 
                     <div class="joinus3-text-container" data-node-id="296:3061">
                         <h2 class="joinus3-title" data-node-id="296:3062">Ele confia em ti.
-Agora podes confiar em nós.</h2>
-                        <p class="joinus3-subtitle" data-node-id="296:3063">Acesso a veterinários. Menos stress. Sem custos proibitivos. Sem sair de casa. Está quase a chegar.</p>
+Em breve vais poder confiar em nós.</h2>
+                        <p class="joinus3-subtitle" data-node-id="296:3063">Acesso a um veterinário, nas horas em que ele atender. Menos stress. Sem custos proibitivos. Sem sair de casa. Está quase a chegar: abre em janeiro de 2027.</p>
                     </div>
                 </div>
+
+                <a href="#reservar" class="joinus3-cta-button" data-name="Button_pata" data-node-id="296:3077">
+                    <span class="joinus3-cta-text" data-node-id="296:3079">Reservar lugar agora</span>
+                </a>
 
                 <p class="joinus3-ps-text" data-node-id="296:3081">P.S. Lembras-te daquele momento em que o teu patudo não estava bem e não sabias o que fazer? Quando o Google só aumentava a ansiedade? A PATA está quase pronta.</p>
 
                 <div class="joinus3-pricing-card" data-name="statistics hover" data-node-id="296:3082">
-                    <p class="joinus3-pricing-text" data-node-id="296:3083">Imagina: daqui a uns meses, o mesmo acontece. Mas desta vez abres a app, pedes um slot e falas com um veterinário. </p>
+                    <p class="joinus3-pricing-text" data-node-id="296:3083">Imagina: daqui a uns meses, o mesmo acontece. Mas dessa vez vais poder abrir a app e, se houver um veterinário a atender, pedir um slot e falar com ele. </p>
                     <p class="joinus3-pricing-highlight" data-node-id="296:3084">Isso vale €9,99 por mês?</p>
                 </div>
             </div>
@@ -1817,6 +1953,7 @@ Agora podes confiar em nós.</h2>
 
                     <a href="#solution1" class="footer-link" data-node-id="337:3485">Solução</a>
                     <a href="#joinus1" class="footer-link" data-node-id="337:3486">Junta-te a nós</a>
+                    <a href="#reservar" class="footer-link" data-node-id="337:3487">Reservar</a>
                 </div>
             </div>
         </div>
@@ -1825,13 +1962,18 @@ Agora podes confiar em nós.</h2>
             <div class="footer-copyright-section" data-node-id="337:3489">
                 <p class="footer-copyright" data-node-id="337:3490">© 2026 PATA. Feito em Portugal para patudos de todo o mundo.</p>
             </div>
-            <p class="footer-disclaimer" data-node-id="337:3492">A PATA presta aconselhamento veterinário por vídeo e não substitui a clínica. Numa emergência, vai de imediato a um centro de atendimento médico-veterinário com serviço de urgência.</p>
+            <p class="footer-disclaimer" data-node-id="337:3492">A PATA vai prestar aconselhamento veterinário por vídeo e não substitui a clínica. Numa emergência, vai de imediato a um centro de atendimento médico-veterinário com serviço de urgência.</p>
             <!-- legal-footer:start -->
 <div class="legal-footer">
 <nav class="legal-links" aria-label="Informação legal">
+<a href="/termos/">Termos e condições</a>
 <a href="/politica-privacidade/">Política de privacidade</a>
+<a href="/precos/">Preços e portes</a>
+<a href="/requisitos/">Requisitos</a>
 <a href="https://www.livroreclamacoes.pt" target="_blank" rel="noopener">Livro de Reclamações</a>
 </nav>
+<p>Resolução alternativa de litígios de consumo: <a href="https://www.cniacc.pt" target="_blank" rel="noopener">CNIACC, Centro Nacional de Informação e Arbitragem de Conflitos de Consumo</a>; <a href="https://www.centroarbitragemlisboa.pt" target="_blank" rel="noopener">Centro de Arbitragem de Conflitos de Consumo de Lisboa</a>; <a href="https://www.cicap.pt" target="_blank" rel="noopener">Centro de Informação de Consumo e Arbitragem do Porto</a>; <a href="https://www.triave.pt" target="_blank" rel="noopener">Centro de Arbitragem de Conflitos de Consumo do Ave, Tâmega e Sousa</a>; <a href="https://www.ciab.pt" target="_blank" rel="noopener">Centro de Informação, Mediação e Arbitragem de Consumo (Tribunal Arbitral de Consumo)</a>; <a href="https://www.consumidoronline.pt" target="_blank" rel="noopener">Centro de Informação, Mediação e Arbitragem do Algarve</a>; <a href="https://www.centrodearbitragemdecoimbra.com" target="_blank" rel="noopener">Centro de Arbitragem de Conflitos de Consumo da Região de Coimbra</a>; <a href="https://www.madeira.gov.pt/cacc" target="_blank" rel="noopener">Centro de Arbitragem de Conflitos de Consumo da Região Autónoma da Madeira</a>; <a href="https://arbitragem.autonoma.pt" target="_blank" rel="noopener">Centro de Arbitragem da Universidade Autónoma de Lisboa</a>; <a href="https://ocimara.pt" target="_blank" rel="noopener">Centro de Informação, Mediação e Arbitragem de Consumo da Região Açores</a>. <a href="https://www.consumidor.gov.pt" target="_blank" rel="noopener">Portal do Consumidor</a>.</p>
+<p>PATA é a marca de Diogo Miguel Amaral Martins, empresário em nome individual. NIF 250203995. Rua Cabeço do Arraial, 7005-797. Telefone 968469394. <a href="mailto:ola@pata.care">ola@pata.care</a></p>
 </div>
 <!-- legal-footer:end -->
         </div>
@@ -1974,6 +2116,40 @@ Agora podes confiar em nós.</h2>
           if (reservarEl) reservarObserver.observe(reservarEl);
         });
       })();
+    </script>
+
+    <script data-cfasync="false">
+      // Lazy load reCAPTCHA using IntersectionObserver (800px before visible)
+      let recaptchaLoaded = false;
+      function loadRecaptcha() {
+        if (recaptchaLoaded) return;
+        recaptchaLoaded = true;
+        const script = document.createElement('script');
+        script.src = 'https://www.google.com/recaptcha/api.js?render=6LdhUGksAAAAAGo00t0qqOVlMKO9qWahRmuto9jX';
+        script.async = true;
+        document.head.appendChild(script);
+        console.log('📧 reCAPTCHA loaded lazily');
+      }
+
+      // Use IntersectionObserver for preloading when reservar section approaches
+      window.addEventListener('DOMContentLoaded', function() {
+        const reservarSection = document.querySelector('.reservar-section') || document.querySelector('#reservar');
+        if (reservarSection) {
+          const recaptchaObserver = new IntersectionObserver(function(entries) {
+            if (entries[0].isIntersecting) {
+              loadRecaptcha();
+              recaptchaObserver.disconnect();
+            }
+          }, { rootMargin: '800px' });
+          recaptchaObserver.observe(reservarSection);
+        }
+
+        // Fallback: also load on form focus for safety
+        const formInputs = document.querySelectorAll('#reservar input, #reservar textarea, #reservar select');
+        formInputs.forEach(function(input) {
+          input.addEventListener('focus', loadRecaptcha, { once: true });
+        });
+      });
     </script>
 
 

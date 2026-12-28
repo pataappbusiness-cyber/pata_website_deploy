@@ -1,10 +1,17 @@
 /* The legal pages (body.legal-page) and the legal footer of every page. Text is at least 16px with line height 1.5. */
-@font-face { font-family: 'Mona Sans'; font-weight: 400; font-display: swap; src: url('https://fonts.bunny.net/mona-sans/files/mona-sans-latin-400-normal.woff2') format('woff2'); }
-@font-face { font-family: 'Mona Sans'; font-weight: 700; font-display: swap; src: url('https://fonts.bunny.net/mona-sans/files/mona-sans-latin-700-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Mona Sans'; font-weight: 400; font-display: swap; src: url('/src/fonts/mona-sans/MonaSans-Regular.woff2') format('woff2'); }
+@font-face { font-family: 'Mona Sans'; font-weight: 700; font-display: swap; src: url('/src/fonts/mona-sans/MonaSans-Bold.woff2') format('woff2'); }
 
 .legal-footer { display: flex; flex-direction: column; gap: 12px; margin-top: 16px; font-family: 'Mona Sans', sans-serif; font-size: 16px; font-weight: 400; line-height: 1.5; text-align: center; overflow-wrap: anywhere; }
 .legal-footer p { margin: 0; color: inherit; font-size: 16px; line-height: 1.5; font-style: normal; } /* beats the older footer rules */
-.legal-footer a { color: inherit; text-decoration: underline; }
+/* every link of a footer reads like a text button: bold, no line */
+.legal-footer a { color: inherit; }
+.legal-footer a, .footer .footer-link, .footer .footer-email { font-weight: 700; text-decoration: none; }
+/* before the opening: the line on every page */
+.lancamento { margin: 12px 0 0; font: 600 18px/1.4 'Mona Sans', sans-serif; }
+.header-content .lancamento { margin: 0; color: #fefeff; font-size: 24px; text-align: center; }
+/* and the sentence under the date of the two texts */
+.aviso { box-sizing: border-box; margin: 16px 0 0; padding: 10px 16px; border: 2px solid #ff943d; border-radius: 12px; background: #fff; color: #1a1a1a; font: 700 16px/1.5 'Mona Sans', sans-serif; }
 /* the home page's notices and the texts next to its boxes follow the same minimum (Anexo 3, rule 6) */
 .footer .footer-disclaimer, .reservar-checkbox-group .reservar-checkbox-label { font-size: 16px; line-height: 1.5; font-style: normal; }
 .footer .legal-footer { padding-bottom: 72px; } /* the back-to-top button (and the draft badge) float over the last lines */

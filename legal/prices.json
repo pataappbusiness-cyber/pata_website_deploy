@@ -1,6 +1,7 @@
 {
   "taken_at": "2026-12-13",
-  "founder_cap": 500,
+  "founder_cap": 100,
+  "founder_cap_note": "100 decided on 2026-12-28. The production setting pricing_config.founder_cap still says 500 and changes to 100 before the opening. A new snapshot taken before that brings 500 back.",
   "vat_mention": "IVA - Regime de Isenção",
   "slots": {
     "agendado": 10.99,
