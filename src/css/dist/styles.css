@@ -1231,7 +1231,7 @@ footer {
 
 .draggable-element {
   position: fixed;
-  bottom: 40px;
+  bottom: min(480px, calc(100vh - 300px));
   right: 40px;
   width: 200px;
   height: 200px;

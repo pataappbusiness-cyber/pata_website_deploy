@@ -150,14 +150,6 @@ class ScrollToTopButton {
     if ('vibrate' in navigator) {
       navigator.vibrate(10);
     }
-
-    // Trigger analytics event (optional)
-    if (typeof gtag !== 'undefined') {
-      gtag('event', 'scroll_to_top_click', {
-        'event_category': 'engagement',
-        'event_label': 'scroll_button'
-      });
-    }
   }
 
   destroy() {
